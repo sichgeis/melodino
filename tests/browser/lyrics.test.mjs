@@ -5,6 +5,30 @@ import {validateLyrics,selectedVerses,lyricPosition} from '../../docs/lyric-timi
 import {ScoreClock} from '../../docs/score-clock.js';
 const read=path=>JSON.parse(readFileSync(new URL(`../../docs/${path}`,import.meta.url)));
 const data=read('lyrics/schlaf-kindlein-schlaf.json'),source=read('arrangements/schlaf-kindlein-schlaf-klarinette-researched-source.json');
+test('Moorhexe keeps its opening rest, both howls and confirmed later-stanza syllables',()=>{
+  const text=read('lyrics/die-alte-moorhexe.json'),score=read('assets/die-alte-moorhexe/playback.json');
+  assert.equal(validateLyrics(text,score),text);
+  assert.equal(text.verses.length,3);assert.equal(score.quarters,48.5);assert.equal(score.notes.length,71);
+  for(const verse of text.verses){
+    assert.deepEqual(verse.lines.map(l=>l.cues[0].at),[.5,5,9,13,17,21,25,29,33,41]);
+    assert.equal(lyricPosition([verse],48.5,{state:'playing',quarter:.49}).cueIndex,-1);
+    assert.equal(lyricPosition([verse],48.5,{state:'playing',quarter:.5}).cueIndex,0);
+  }
+  assert.deepEqual(text.verses[0].lines.slice(-2).map(l=>l.cues.map(c=>[c.at,c.duration])),[[[33,8]],[[41,7.5]]]);
+  for(const verse of text.verses.slice(1)){
+    assert.deepEqual(verse.lines.slice(4,6).map(l=>[l.cues.at(-1).at,l.cues.at(-1).duration]),[[20,1],[24,1]]);
+    assert.deepEqual(verse.lines.slice(-2).map(l=>l.cues.length),[7,7]);
+    assert.equal(verse.lines.at(-1).cues.at(-1).duration,2.5);
+    assert.ok(verse.performance_note.includes('gemeinsam'));
+  }
+  const combined=text.verses.slice(1).map(v=>v.lines.slice(2,4).map(l=>l.cues.at(-1).text));
+  assert.deepEqual(combined,[['Schlangen,','langen'],['strickte','schickte,']]);
+  assert.throws(()=>validateLyrics(text)); // A delayed first syllable requires the actual score.
+  const skipped=structuredClone(text);const line=skipped.verses[0].lines[0];line.cues.shift();line.text='alte Moorhexe hext,';
+  assert.throws(()=>validateLyrics(skipped,score)); // Never hide an actual opening note.
+  const acrossRest=structuredClone(text);acrossRest.verses[0].lines[0].cues[0].at=0;acrossRest.verses[0].lines[0].cues[0].duration=1;
+  assert.throws(()=>validateLyrics(acrossRest,score));
+});
 test('three historical text verses each match all 30 melody notes, including pickups within lines',()=>{
   assert.equal(validateLyrics(data,source),data);
   assert.deepEqual(data.verses.map(v=>v.historical_number),[1,2,4]);

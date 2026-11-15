@@ -1,0 +1,372 @@
+{
+  "schema_version": 2,
+  "title": "Die alte Moorhexe",
+  "bpm": 104,
+  "quarters": 48.5,
+  "room": 1,
+  "tracks": [
+    {
+      "role": "melody",
+      "instrument": "clarinet",
+      "volume": 100,
+      "pan": 64,
+      "notes": [
+        {
+          "at": 0.5,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 1,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 1.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 2,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 3,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 3.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 4,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 5,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 5.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 6,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 6.5,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 7,
+          "duration": 0.5,
+          "midi": 66
+        },
+        {
+          "at": 7.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 8,
+          "duration": 1,
+          "midi": 64
+        },
+        {
+          "at": 9,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 9.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 10,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 10.5,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 11,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 11.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 12,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 13,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 13.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 14,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 14.5,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 15,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 15.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 16,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 17,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 17.5,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 18,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 18.5,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 19,
+          "duration": 0.5,
+          "midi": 72
+        },
+        {
+          "at": 19.5,
+          "duration": 0.5,
+          "midi": 72
+        },
+        {
+          "at": 20,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 20.5,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 21,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 21.5,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 22,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 22.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 23,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 23.5,
+          "duration": 0.5,
+          "midi": 71
+        },
+        {
+          "at": 24,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 24.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 25,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 25.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 26,
+          "duration": 0.5,
+          "midi": 66
+        },
+        {
+          "at": 26.5,
+          "duration": 0.5,
+          "midi": 66
+        },
+        {
+          "at": 27,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 27.5,
+          "duration": 0.5,
+          "midi": 69
+        },
+        {
+          "at": 28,
+          "duration": 1,
+          "midi": 66
+        },
+        {
+          "at": 29,
+          "duration": 0.5,
+          "midi": 66
+        },
+        {
+          "at": 29.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 30,
+          "duration": 1,
+          "midi": 69
+        },
+        {
+          "at": 31,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 31.5,
+          "duration": 0.5,
+          "midi": 66
+        },
+        {
+          "at": 32,
+          "duration": 1,
+          "midi": 64
+        },
+        {
+          "at": 33,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 33.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 34,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 35,
+          "duration": 1,
+          "midi": 76
+        },
+        {
+          "at": 36,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 37,
+          "duration": 1,
+          "midi": 69
+        },
+        {
+          "at": 38,
+          "duration": 3,
+          "midi": 71
+        },
+        {
+          "at": 41,
+          "duration": 0.5,
+          "midi": 64
+        },
+        {
+          "at": 41.5,
+          "duration": 0.5,
+          "midi": 67
+        },
+        {
+          "at": 42,
+          "duration": 1,
+          "midi": 71
+        },
+        {
+          "at": 43,
+          "duration": 1,
+          "midi": 69
+        },
+        {
+          "at": 44,
+          "duration": 1,
+          "midi": 67
+        },
+        {
+          "at": 45,
+          "duration": 1,
+          "midi": 66
+        },
+        {
+          "at": 46,
+          "duration": 2.5,
+          "midi": 64
+        }
+      ]
+    }
+  ]
+}

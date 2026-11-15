@@ -12,7 +12,7 @@ export function validateLyrics(data, score) {
       if(typeof line.text!=='string'||!line.text.length||line.text.length>500||!Array.isArray(line.cues)||!line.cues.length)throw Error('Ungültige Textzeile.');
       let text='';
       for(const cue of line.cues){
-        if(!cue||!Number.isFinite(cue.at)||cue.at<end-1e-7||(count===0&&cue.at!==0)||!Number.isFinite(cue.duration)||cue.duration<=0||
+        if(!cue||!Number.isFinite(cue.at)||cue.at<end-1e-7||(count===0&&!score&&cue.at!==0)||!Number.isFinite(cue.duration)||cue.duration<=0||
             cue.at+cue.duration>data.quarters+1e-7||typeof cue.text!=='string'||!cue.text.length||cue.text.length>80||typeof cue.spaceAfter!=='boolean'||
             (cue.kind!==undefined&&cue.kind!=='spoken'))throw Error('Ungültige Silbenposition.');
         text+=cue.text+(cue.spaceAfter?' ':'');end=cue.at+cue.duration;count++;

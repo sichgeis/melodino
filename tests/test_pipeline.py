@@ -407,3 +407,50 @@ def test_weiblein_photo_notes_rests_fermatas_and_exports():
     assert len(actual_midi) == 58
     for actual, wanted in zip(actual_midi, original):
         assert actual == pytest.approx((wanted[0], wanted[2], wanted[1]), abs=.002)
+
+
+def test_moorhexe_photo_system_break_slurs_ties_and_exports():
+    root = EXAMPLE.parent.parent
+    pitches = [
+        'E4 E4 G4', 'B4 E4 G4', 'B4 E4 G4', 'B4 A4 F#4 G4',
+        'E4 E4 G4', 'B4 B4 E4 G4', 'B4 E4 G4', 'B4 B4 E4 G4',
+        'B4 B4 B4', 'A4 A4 C5 C5', 'A4 A4 A4 A4', 'G4 G4 B4 B4',
+        'G4 G4 G4 G4', 'F#4 F#4 A4 A4', 'F#4 F#4 G4', 'A4 G4 F#4',
+        'E4 E4 G4', 'B4 E5', 'B4 A4', 'B4', 'B4 E4 G4',
+        'B4 A4', 'G4 F#4', 'E4', 'E4',
+    ]
+    durations = [
+        [.5]*3, [1,.5,.5], [1,.5,.5], [.5]*4,
+        [1,.5,.5], [.5]*4, [1,.5,.5], [.5]*4,
+        [1,.5,.5], [.5]*4, [.5]*4, [.5]*4,
+        [.5]*4, [.5]*4, [1,.5,.5], [1,.5,.5],
+        [1,.5,.5], [1,1], [1,1], [2], [1,.5,.5], [1,1], [1,1], [2], [.5],
+    ]
+    for path in ['examples/die-alte-moorhexe.musicxml', 'docs/assets/die-alte-moorhexe/score.musicxml']:
+        score = converter.parse(str(root / path))
+        bars = list(score.parts[0].getElementsByClass(stream.Measure))
+        assert len(bars) == 25
+        assert [float(m.duration.quarterLength) for m in bars] == [2]*24 + [.5]
+        assert bars[0].keySignature.sharps == 1
+        assert bars[0].timeSignature.ratioString == '2/4'
+        assert bars[0].notesAndRests[0].isRest
+        assert bars[0].notesAndRests[0].quarterLength == .5
+        assert len(list(score.recurse().getElementsByClass(note.Rest))) == 1
+        for actual, names, lengths in zip(bars, pitches, durations):
+            assert [n.nameWithOctave for n in actual.notes] == names.split()
+            assert [n.quarterLength for n in actual.notes] == lengths
+        assert [(i+1,n.tie.type) for i,m in enumerate(bars) for n in m.notes if n.tie] == [
+            (20,'start'), (21,'stop'), (24,'start'), (25,'stop')]
+        slurs = list(score.recurse().getElementsByClass('Slur'))
+        assert len(slurs) == 2
+        assert [(s.getFirst().measureNumber,s.getLast().measureNumber) for s in slurs] == [(17,21),(21,25)]
+    original = [e for e in events(score, True) if e[2] is not None]
+    playback = json.loads((root / 'docs/assets/die-alte-moorhexe/playback.json').read_text())
+    assert playback['quarters'] == 48.5
+    assert len(original) == len(playback['notes']) == 71
+    assert playback['notes'] == [dict(at=o,duration=d,midi=p) for o,d,p,_,_ in original]
+    assert [(n['at'],n['duration'],n['midi']) for n in playback['notes'] if n['duration'] > 1] == [(38,3,71),(46,2.5,64)]
+    actual_midi = midi_events(root / 'docs/assets/die-alte-moorhexe/melody.mid')
+    assert len(actual_midi) == 71
+    for actual,wanted in zip(actual_midi,original):
+        assert actual == pytest.approx((wanted[0],wanted[2],wanted[1]),abs=.002)

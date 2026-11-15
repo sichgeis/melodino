@@ -2,6 +2,11 @@
   "schema_version": 1,
   "songs": [
     {
+      "slug": "die-alte-moorhexe",
+      "url": "lyrics/die-alte-moorhexe.json",
+      "preferredVersion": "original"
+    },
+    {
       "slug": "schlaf-kindlein-schlaf-klarinette",
       "url": "lyrics/schlaf-kindlein-schlaf.json",
       "preferredVersion": "researched"

@@ -65,3 +65,11 @@ Melodienote. Bei Validierung gegen playback.json muss die gesamte Sprechdauer
 frei von Melodienoten sein; alle gesungenen Noten müssen weiterhin lückenlos
 zugeordnet werden. Andere `kind`-Werte werden abgelehnt. Beispiel:
 „Hab ’ne Tante aus Marokko“, sechs gesprochene Viertel „hipp–hopp“.
+
+## Notierte Anfangspause (15.11.2026)
+
+Bei zugeordneter Melodie darf das erste Text-Cue nach null beginnen,
+wenn davor ausschließlich notierte Pause liegt. Alle Melodietöne müssen
+weiterhin genau einmal zugeordnet werden; die Anfangspause erhält keine
+aktive Silbe. Ohne Melodie bleibt der Textbeginn bei null erforderlich.
+Einzelauftrag: „Die alte Moorhexe“, specs/015-die-alte-moorhexe.md.

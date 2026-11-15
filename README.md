@@ -223,6 +223,12 @@ Details und Prüfkriterien: [Liedspezifikation](specs/002-baeume.md).
 
 ## Tests und lokale Seite
 
+„Die alte Moorhexe“ ist mit allen drei Strophen aus dem Nutzerfoto als
+Singalong verfügbar: Musik Wolfgang Jehn, Text Margarete Jehn. Die bestätigte
+Mitsing-Zuordnung der Strophen 2/3 ist im Player erklärt. e-Moll, 2/4,
+104 BPM und ein Takt Atemzeit zwischen Strophen; siehe
+[Liedspezifikation](specs/015-die-alte-moorhexe.md).
+
 ```sh
 pytest -q
 python -m http.server 8000 --directory docs

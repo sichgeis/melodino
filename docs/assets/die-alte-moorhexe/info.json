@@ -1,0 +1,19 @@
+{
+  "title": "Die alte Moorhexe",
+  "source": "Aus MusicXML importiert",
+  "bpm": 104.0,
+  "instrument": "clarinet",
+  "duration_seconds": 27.98076923076923,
+  "score_duration_seconds": 27.98076923076923,
+  "quarters": 48.5,
+  "note_count": 71,
+  "transpose": 0,
+  "measure_quarters": 2.0,
+  "verse_gap_bars": 1,
+  "files": {
+    "midi": "melody.mid",
+    "musicxml": "score.musicxml",
+    "csv": "notes.csv",
+    "playback": "playback.json"
+  }
+}

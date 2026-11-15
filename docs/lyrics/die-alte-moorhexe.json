@@ -1,0 +1,1364 @@
+{
+  "schema_version": 1,
+  "title": "Die alte Moorhexe",
+  "quarters": 48.5,
+  "credit": "Musik: Wolfgang Jehn · Text: Margarete Jehn · Vorlage: Autorenverlag Worpsweder Musikwerkstatt.",
+  "source": "Alle drei Strophen aus dem bereitgestellten Notenfoto auf ausdrücklichen Nutzerauftrag übertragen. Mitsing-Zuordnung der Strophen 2 und 3 vom Nutzer bestätigt. Foto und Illustration bleiben privat.",
+  "verses": [
+    {
+      "id": "witch",
+      "label": "Die Moorhexe",
+      "lines": [
+        {
+          "text": "Die alte Moorhexe hext,",
+          "cues": [
+            {
+              "at": 0.5,
+              "duration": 0.5,
+              "text": "Die",
+              "spaceAfter": true
+            },
+            {
+              "at": 1,
+              "duration": 0.5,
+              "text": "al",
+              "spaceAfter": false
+            },
+            {
+              "at": 1.5,
+              "duration": 0.5,
+              "text": "te",
+              "spaceAfter": true
+            },
+            {
+              "at": 2,
+              "duration": 1,
+              "text": "Moor",
+              "spaceAfter": false
+            },
+            {
+              "at": 3,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 3.5,
+              "duration": 0.5,
+              "text": "xe",
+              "spaceAfter": true
+            },
+            {
+              "at": 4,
+              "duration": 1,
+              "text": "hext,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hext im Teufelsmoor herum,",
+          "cues": [
+            {
+              "at": 5,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 5.5,
+              "duration": 0.5,
+              "text": "im",
+              "spaceAfter": true
+            },
+            {
+              "at": 6,
+              "duration": 0.5,
+              "text": "Teu",
+              "spaceAfter": false
+            },
+            {
+              "at": 6.5,
+              "duration": 0.5,
+              "text": "fels",
+              "spaceAfter": false
+            },
+            {
+              "at": 7,
+              "duration": 0.5,
+              "text": "moor",
+              "spaceAfter": true
+            },
+            {
+              "at": 7.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 8,
+              "duration": 1,
+              "text": "rum,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "dreht sich wild im Tanze um,",
+          "cues": [
+            {
+              "at": 9,
+              "duration": 0.5,
+              "text": "dreht",
+              "spaceAfter": true
+            },
+            {
+              "at": 9.5,
+              "duration": 0.5,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 10,
+              "duration": 0.5,
+              "text": "wild",
+              "spaceAfter": true
+            },
+            {
+              "at": 10.5,
+              "duration": 0.5,
+              "text": "im",
+              "spaceAfter": true
+            },
+            {
+              "at": 11,
+              "duration": 0.5,
+              "text": "Tan",
+              "spaceAfter": false
+            },
+            {
+              "at": 11.5,
+              "duration": 0.5,
+              "text": "ze",
+              "spaceAfter": true
+            },
+            {
+              "at": 12,
+              "duration": 1,
+              "text": "um,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "lacht sich schief und lacht sich krumm,",
+          "cues": [
+            {
+              "at": 13,
+              "duration": 0.5,
+              "text": "lacht",
+              "spaceAfter": true
+            },
+            {
+              "at": 13.5,
+              "duration": 0.5,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 14,
+              "duration": 0.5,
+              "text": "schief",
+              "spaceAfter": true
+            },
+            {
+              "at": 14.5,
+              "duration": 0.5,
+              "text": "und",
+              "spaceAfter": true
+            },
+            {
+              "at": 15,
+              "duration": 0.5,
+              "text": "lacht",
+              "spaceAfter": true
+            },
+            {
+              "at": 15.5,
+              "duration": 0.5,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 16,
+              "duration": 1,
+              "text": "krumm,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "wenn die Tiere ängstlich wittern",
+          "cues": [
+            {
+              "at": 17,
+              "duration": 0.5,
+              "text": "wenn",
+              "spaceAfter": true
+            },
+            {
+              "at": 17.5,
+              "duration": 0.5,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 18,
+              "duration": 0.5,
+              "text": "Tie",
+              "spaceAfter": false
+            },
+            {
+              "at": 18.5,
+              "duration": 0.5,
+              "text": "re",
+              "spaceAfter": true
+            },
+            {
+              "at": 19,
+              "duration": 0.5,
+              "text": "ängst",
+              "spaceAfter": false
+            },
+            {
+              "at": 19.5,
+              "duration": 0.5,
+              "text": "lich",
+              "spaceAfter": true
+            },
+            {
+              "at": 20,
+              "duration": 0.5,
+              "text": "wit",
+              "spaceAfter": false
+            },
+            {
+              "at": 20.5,
+              "duration": 0.5,
+              "text": "tern",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "und die Kinder alle zittern,",
+          "cues": [
+            {
+              "at": 21,
+              "duration": 0.5,
+              "text": "und",
+              "spaceAfter": true
+            },
+            {
+              "at": 21.5,
+              "duration": 0.5,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 22,
+              "duration": 0.5,
+              "text": "Kin",
+              "spaceAfter": false
+            },
+            {
+              "at": 22.5,
+              "duration": 0.5,
+              "text": "der",
+              "spaceAfter": true
+            },
+            {
+              "at": 23,
+              "duration": 0.5,
+              "text": "al",
+              "spaceAfter": false
+            },
+            {
+              "at": 23.5,
+              "duration": 0.5,
+              "text": "le",
+              "spaceAfter": true
+            },
+            {
+              "at": 24,
+              "duration": 0.5,
+              "text": "zit",
+              "spaceAfter": false
+            },
+            {
+              "at": 24.5,
+              "duration": 0.5,
+              "text": "tern,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hält die ganze Welt für dumm,",
+          "cues": [
+            {
+              "at": 25,
+              "duration": 0.5,
+              "text": "hält",
+              "spaceAfter": true
+            },
+            {
+              "at": 25.5,
+              "duration": 0.5,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 26,
+              "duration": 0.5,
+              "text": "gan",
+              "spaceAfter": false
+            },
+            {
+              "at": 26.5,
+              "duration": 0.5,
+              "text": "ze",
+              "spaceAfter": true
+            },
+            {
+              "at": 27,
+              "duration": 0.5,
+              "text": "Welt",
+              "spaceAfter": true
+            },
+            {
+              "at": 27.5,
+              "duration": 0.5,
+              "text": "für",
+              "spaceAfter": true
+            },
+            {
+              "at": 28,
+              "duration": 1,
+              "text": "dumm,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hext herum, hext herum.",
+          "cues": [
+            {
+              "at": 29,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 29.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 30,
+              "duration": 1,
+              "text": "rum,",
+              "spaceAfter": true
+            },
+            {
+              "at": 31,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 31.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 32,
+              "duration": 1,
+              "text": "rum.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Hu!",
+          "cues": [
+            {
+              "at": 33,
+              "duration": 8,
+              "text": "Hu!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Hu!",
+          "cues": [
+            {
+              "at": 41,
+              "duration": 7.5,
+              "text": "Hu!",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ],
+      "historical_number": 1
+    },
+    {
+      "id": "midnight",
+      "label": "Gegen Mitternacht",
+      "performance_note": "Mitsing-Zuordnung: „Schlan-gen“ und „lan-gen“ jeweils gemeinsam auf dem gehaltenen Ton singen. „Stall“ und „all“ jeweils über zwei gleiche Töne halten (doppelt unterstrichen).",
+      "lines": [
+        {
+          "text": "Gegen Mitternacht jedoch",
+          "cues": [
+            {
+              "at": 0.5,
+              "duration": 0.5,
+              "text": "Ge",
+              "spaceAfter": false
+            },
+            {
+              "at": 1,
+              "duration": 0.5,
+              "text": "gen",
+              "spaceAfter": true
+            },
+            {
+              "at": 1.5,
+              "duration": 0.5,
+              "text": "Mit",
+              "spaceAfter": false
+            },
+            {
+              "at": 2,
+              "duration": 1,
+              "text": "ter",
+              "spaceAfter": false
+            },
+            {
+              "at": 3,
+              "duration": 0.5,
+              "text": "nacht",
+              "spaceAfter": true
+            },
+            {
+              "at": 3.5,
+              "duration": 0.5,
+              "text": "je",
+              "spaceAfter": false
+            },
+            {
+              "at": 4,
+              "duration": 1,
+              "text": "doch",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "fährt sie in ihr Hexenloch,",
+          "cues": [
+            {
+              "at": 5,
+              "duration": 0.5,
+              "text": "fährt",
+              "spaceAfter": true
+            },
+            {
+              "at": 5.5,
+              "duration": 0.5,
+              "text": "sie",
+              "spaceAfter": true
+            },
+            {
+              "at": 6,
+              "duration": 0.5,
+              "text": "in",
+              "spaceAfter": true
+            },
+            {
+              "at": 6.5,
+              "duration": 0.5,
+              "text": "ihr",
+              "spaceAfter": true
+            },
+            {
+              "at": 7,
+              "duration": 0.5,
+              "text": "He",
+              "spaceAfter": false
+            },
+            {
+              "at": 7.5,
+              "duration": 0.5,
+              "text": "xen",
+              "spaceAfter": false
+            },
+            {
+              "at": 8,
+              "duration": 1,
+              "text": "loch,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "füttert ihre sieben Schlangen,",
+          "cues": [
+            {
+              "at": 9,
+              "duration": 0.5,
+              "text": "füt",
+              "spaceAfter": false
+            },
+            {
+              "at": 9.5,
+              "duration": 0.5,
+              "text": "tert",
+              "spaceAfter": true
+            },
+            {
+              "at": 10,
+              "duration": 0.5,
+              "text": "ih",
+              "spaceAfter": false
+            },
+            {
+              "at": 10.5,
+              "duration": 0.5,
+              "text": "re",
+              "spaceAfter": true
+            },
+            {
+              "at": 11,
+              "duration": 0.5,
+              "text": "sie",
+              "spaceAfter": false
+            },
+            {
+              "at": 11.5,
+              "duration": 0.5,
+              "text": "ben",
+              "spaceAfter": true
+            },
+            {
+              "at": 12,
+              "duration": 1,
+              "text": "Schlangen,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "bringt den schnellen, starken, langen",
+          "cues": [
+            {
+              "at": 13,
+              "duration": 0.5,
+              "text": "bringt",
+              "spaceAfter": true
+            },
+            {
+              "at": 13.5,
+              "duration": 0.5,
+              "text": "den",
+              "spaceAfter": true
+            },
+            {
+              "at": 14,
+              "duration": 0.5,
+              "text": "schnel",
+              "spaceAfter": false
+            },
+            {
+              "at": 14.5,
+              "duration": 0.5,
+              "text": "len,",
+              "spaceAfter": true
+            },
+            {
+              "at": 15,
+              "duration": 0.5,
+              "text": "star",
+              "spaceAfter": false
+            },
+            {
+              "at": 15.5,
+              "duration": 0.5,
+              "text": "ken,",
+              "spaceAfter": true
+            },
+            {
+              "at": 16,
+              "duration": 1,
+              "text": "langen",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Hexenbesen aus dem Stall,",
+          "cues": [
+            {
+              "at": 17,
+              "duration": 0.5,
+              "text": "He",
+              "spaceAfter": false
+            },
+            {
+              "at": 17.5,
+              "duration": 0.5,
+              "text": "xen",
+              "spaceAfter": false
+            },
+            {
+              "at": 18,
+              "duration": 0.5,
+              "text": "be",
+              "spaceAfter": false
+            },
+            {
+              "at": 18.5,
+              "duration": 0.5,
+              "text": "sen",
+              "spaceAfter": true
+            },
+            {
+              "at": 19,
+              "duration": 0.5,
+              "text": "aus",
+              "spaceAfter": true
+            },
+            {
+              "at": 19.5,
+              "duration": 0.5,
+              "text": "dem",
+              "spaceAfter": true
+            },
+            {
+              "at": 20,
+              "duration": 1,
+              "text": "Stall,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "scharrt und raschelt überall,",
+          "cues": [
+            {
+              "at": 21,
+              "duration": 0.5,
+              "text": "scharrt",
+              "spaceAfter": true
+            },
+            {
+              "at": 21.5,
+              "duration": 0.5,
+              "text": "und",
+              "spaceAfter": true
+            },
+            {
+              "at": 22,
+              "duration": 0.5,
+              "text": "ra",
+              "spaceAfter": false
+            },
+            {
+              "at": 22.5,
+              "duration": 0.5,
+              "text": "schelt",
+              "spaceAfter": true
+            },
+            {
+              "at": 23,
+              "duration": 0.5,
+              "text": "ü",
+              "spaceAfter": false
+            },
+            {
+              "at": 23.5,
+              "duration": 0.5,
+              "text": "ber",
+              "spaceAfter": false
+            },
+            {
+              "at": 24,
+              "duration": 1,
+              "text": "all,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hält die ganze Welt für dumm,",
+          "cues": [
+            {
+              "at": 25,
+              "duration": 0.5,
+              "text": "hält",
+              "spaceAfter": true
+            },
+            {
+              "at": 25.5,
+              "duration": 0.5,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 26,
+              "duration": 0.5,
+              "text": "gan",
+              "spaceAfter": false
+            },
+            {
+              "at": 26.5,
+              "duration": 0.5,
+              "text": "ze",
+              "spaceAfter": true
+            },
+            {
+              "at": 27,
+              "duration": 0.5,
+              "text": "Welt",
+              "spaceAfter": true
+            },
+            {
+              "at": 27.5,
+              "duration": 0.5,
+              "text": "für",
+              "spaceAfter": true
+            },
+            {
+              "at": 28,
+              "duration": 1,
+              "text": "dumm,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hext herum, hext herum.",
+          "cues": [
+            {
+              "at": 29,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 29.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 30,
+              "duration": 1,
+              "text": "rum,",
+              "spaceAfter": true
+            },
+            {
+              "at": 31,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 31.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 32,
+              "duration": 1,
+              "text": "rum.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Huhuhu-u-u-u-uh!",
+          "cues": [
+            {
+              "at": 33,
+              "duration": 0.5,
+              "text": "Hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 33.5,
+              "duration": 0.5,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 34,
+              "duration": 1,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 35,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 36,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 37,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 38,
+              "duration": 3,
+              "text": "-uh!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Huhuhu-u-u-u-uh!",
+          "cues": [
+            {
+              "at": 41,
+              "duration": 0.5,
+              "text": "Hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 41.5,
+              "duration": 0.5,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 42,
+              "duration": 1,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 43,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 44,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 45,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 46,
+              "duration": 2.5,
+              "text": "-uh!",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ],
+      "historical_number": 2
+    },
+    {
+      "id": "stocking",
+      "label": "Der Ringelstrumpf",
+      "performance_note": "Mitsing-Zuordnung: „strick-te“ und „schick-te“ jeweils gemeinsam auf dem gehaltenen Ton singen. „drin“ und „hin“ jeweils über zwei gleiche Töne halten (doppelt unterstrichen).",
+      "lines": [
+        {
+          "text": "Bei dem Spuk um fünf im Sumpf",
+          "cues": [
+            {
+              "at": 0.5,
+              "duration": 0.5,
+              "text": "Bei",
+              "spaceAfter": true
+            },
+            {
+              "at": 1,
+              "duration": 0.5,
+              "text": "dem",
+              "spaceAfter": true
+            },
+            {
+              "at": 1.5,
+              "duration": 0.5,
+              "text": "Spuk",
+              "spaceAfter": true
+            },
+            {
+              "at": 2,
+              "duration": 1,
+              "text": "um",
+              "spaceAfter": true
+            },
+            {
+              "at": 3,
+              "duration": 0.5,
+              "text": "fünf",
+              "spaceAfter": true
+            },
+            {
+              "at": 3.5,
+              "duration": 0.5,
+              "text": "im",
+              "spaceAfter": true
+            },
+            {
+              "at": 4,
+              "duration": 1,
+              "text": "Sumpf",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "ging verlorn ihr Ringelstrumpf.",
+          "cues": [
+            {
+              "at": 5,
+              "duration": 0.5,
+              "text": "ging",
+              "spaceAfter": true
+            },
+            {
+              "at": 5.5,
+              "duration": 0.5,
+              "text": "ver",
+              "spaceAfter": false
+            },
+            {
+              "at": 6,
+              "duration": 0.5,
+              "text": "lorn",
+              "spaceAfter": true
+            },
+            {
+              "at": 6.5,
+              "duration": 0.5,
+              "text": "ihr",
+              "spaceAfter": true
+            },
+            {
+              "at": 7,
+              "duration": 0.5,
+              "text": "Rin",
+              "spaceAfter": false
+            },
+            {
+              "at": 7.5,
+              "duration": 0.5,
+              "text": "gel",
+              "spaceAfter": false
+            },
+            {
+              "at": 8,
+              "duration": 1,
+              "text": "strumpf.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Jener rote, linksgestrickte",
+          "cues": [
+            {
+              "at": 9,
+              "duration": 0.5,
+              "text": "Je",
+              "spaceAfter": false
+            },
+            {
+              "at": 9.5,
+              "duration": 0.5,
+              "text": "ner",
+              "spaceAfter": true
+            },
+            {
+              "at": 10,
+              "duration": 0.5,
+              "text": "ro",
+              "spaceAfter": false
+            },
+            {
+              "at": 10.5,
+              "duration": 0.5,
+              "text": "te,",
+              "spaceAfter": true
+            },
+            {
+              "at": 11,
+              "duration": 0.5,
+              "text": "links",
+              "spaceAfter": false
+            },
+            {
+              "at": 11.5,
+              "duration": 0.5,
+              "text": "ge",
+              "spaceAfter": false
+            },
+            {
+              "at": 12,
+              "duration": 1,
+              "text": "strickte",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Strumpf, den ihre Schwester schickte,",
+          "cues": [
+            {
+              "at": 13,
+              "duration": 0.5,
+              "text": "Strumpf,",
+              "spaceAfter": true
+            },
+            {
+              "at": 13.5,
+              "duration": 0.5,
+              "text": "den",
+              "spaceAfter": true
+            },
+            {
+              "at": 14,
+              "duration": 0.5,
+              "text": "ih",
+              "spaceAfter": false
+            },
+            {
+              "at": 14.5,
+              "duration": 0.5,
+              "text": "re",
+              "spaceAfter": true
+            },
+            {
+              "at": 15,
+              "duration": 0.5,
+              "text": "Schwes",
+              "spaceAfter": false
+            },
+            {
+              "at": 15.5,
+              "duration": 0.5,
+              "text": "ter",
+              "spaceAfter": true
+            },
+            {
+              "at": 16,
+              "duration": 1,
+              "text": "schickte,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hängt in einer Birke drin,",
+          "cues": [
+            {
+              "at": 17,
+              "duration": 0.5,
+              "text": "hängt",
+              "spaceAfter": true
+            },
+            {
+              "at": 17.5,
+              "duration": 0.5,
+              "text": "in",
+              "spaceAfter": true
+            },
+            {
+              "at": 18,
+              "duration": 0.5,
+              "text": "ei",
+              "spaceAfter": false
+            },
+            {
+              "at": 18.5,
+              "duration": 0.5,
+              "text": "ner",
+              "spaceAfter": true
+            },
+            {
+              "at": 19,
+              "duration": 0.5,
+              "text": "Bir",
+              "spaceAfter": false
+            },
+            {
+              "at": 19.5,
+              "duration": 0.5,
+              "text": "ke",
+              "spaceAfter": true
+            },
+            {
+              "at": 20,
+              "duration": 1,
+              "text": "drin,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "flattert einsam vor sich hin;",
+          "cues": [
+            {
+              "at": 21,
+              "duration": 0.5,
+              "text": "flat",
+              "spaceAfter": false
+            },
+            {
+              "at": 21.5,
+              "duration": 0.5,
+              "text": "tert",
+              "spaceAfter": true
+            },
+            {
+              "at": 22,
+              "duration": 0.5,
+              "text": "ein",
+              "spaceAfter": false
+            },
+            {
+              "at": 22.5,
+              "duration": 0.5,
+              "text": "sam",
+              "spaceAfter": true
+            },
+            {
+              "at": 23,
+              "duration": 0.5,
+              "text": "vor",
+              "spaceAfter": true
+            },
+            {
+              "at": 23.5,
+              "duration": 0.5,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 24,
+              "duration": 1,
+              "text": "hin;",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hält die ganze Welt für dumm,",
+          "cues": [
+            {
+              "at": 25,
+              "duration": 0.5,
+              "text": "hält",
+              "spaceAfter": true
+            },
+            {
+              "at": 25.5,
+              "duration": 0.5,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 26,
+              "duration": 0.5,
+              "text": "gan",
+              "spaceAfter": false
+            },
+            {
+              "at": 26.5,
+              "duration": 0.5,
+              "text": "ze",
+              "spaceAfter": true
+            },
+            {
+              "at": 27,
+              "duration": 0.5,
+              "text": "Welt",
+              "spaceAfter": true
+            },
+            {
+              "at": 27.5,
+              "duration": 0.5,
+              "text": "für",
+              "spaceAfter": true
+            },
+            {
+              "at": 28,
+              "duration": 1,
+              "text": "dumm,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "hext herum, hext herum.",
+          "cues": [
+            {
+              "at": 29,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 29.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 30,
+              "duration": 1,
+              "text": "rum,",
+              "spaceAfter": true
+            },
+            {
+              "at": 31,
+              "duration": 0.5,
+              "text": "hext",
+              "spaceAfter": true
+            },
+            {
+              "at": 31.5,
+              "duration": 0.5,
+              "text": "he",
+              "spaceAfter": false
+            },
+            {
+              "at": 32,
+              "duration": 1,
+              "text": "rum.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Huhuhu-u-u-u-uh!",
+          "cues": [
+            {
+              "at": 33,
+              "duration": 0.5,
+              "text": "Hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 33.5,
+              "duration": 0.5,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 34,
+              "duration": 1,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 35,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 36,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 37,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 38,
+              "duration": 3,
+              "text": "-uh!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Huhuhu-u-u-u-uh!",
+          "cues": [
+            {
+              "at": 41,
+              "duration": 0.5,
+              "text": "Hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 41.5,
+              "duration": 0.5,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 42,
+              "duration": 1,
+              "text": "hu",
+              "spaceAfter": false
+            },
+            {
+              "at": 43,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 44,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 45,
+              "duration": 1,
+              "text": "-u",
+              "spaceAfter": false
+            },
+            {
+              "at": 46,
+              "duration": 2.5,
+              "text": "-uh!",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ],
+      "historical_number": 3
+    }
+  ]
+}

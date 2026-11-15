@@ -15,7 +15,8 @@ from dataclasses import dataclass
 from pathlib import Path
 
 import numpy as np
-from music21 import chord, converter, instrument, key, metadata, meter, note, stream, tempo
+from music21 import bar as barline
+from music21 import chord, converter, instrument, key, metadata, meter, note, repeat, stream, tempo
 
 RATE = 44100
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
@@ -77,7 +78,10 @@ def load_song(path: Path) -> Song:
             raise ValueError('Quelle muss Text sein.')
     elif path.suffix.lower() in {'.musicxml', '.xml', '.mxl'}:
         score = converter.parse(str(path))
-        score = score.expandRepeats()
+        # music21's expansion can detach slur endpoints even without repeats.
+        # Keep the original object graph when there is nothing to expand.
+        if any(isinstance(obj, (barline.Repeat, repeat.RepeatExpression)) for obj in score.recurse()):
+            score = score.expandRepeats()
         score = score.toSoundingPitch()
         title = (
             (score.metadata.title or score.metadata.movementName)
