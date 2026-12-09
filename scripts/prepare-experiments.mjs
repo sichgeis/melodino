@@ -16,7 +16,7 @@ const measures = [
 ];
 write('examples/schlaf-kindlein-schlaf-vergleich.json', {
   title: 'Schlaf, Kindlein, schlaf – recherchierte Vergleichsmelodie',
-  source: 'Gemeinfreie Reichardt-Melodie; unabhängig nach Liederkiste und Sing Kinderlieder geprüft, nach F transponiert; siehe research/schlaf-kindlein-schlaf.md',
+  source: 'Gemeinfreie Reichardt-Melodie; unabhängig nach Liederkiste und Sing Kinderlieder geprüft, nach F transponiert',
   key: 'F', meter: '4/4', bpm: 104, measures
 });
 const pitches = {'A4':69,'G4':67,'F4':65,'C4':60,'B-4':70,'C5':72};
