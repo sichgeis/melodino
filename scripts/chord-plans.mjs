@@ -1,4 +1,10 @@
 export const curated={
+  // Wechsel zwischen 3/4 und 2/4. Je 21 Viertel pro Abschnitt, Taktanfänge im Plan.
+  'singt-ein-vogel':{measure:21,pickup:1,plan:[
+    [1,'D'],[4,'D'],[7,'A'],[9,'D'],[12,'G'],[15,'D'],[18,'A'],[20,'D'],
+    [22,'D'],[24,'G'],[25,'D'],[27,'G'],[28,'D'],[31,'A'],[33,'D'],[36,'G'],[39,'D'],[40,'A'],[41,'D'],
+    [43,'D'],[45,'G'],[46,'D'],[48,'G'],[49,'D'],[52,'A'],[54,'D'],[57,'G'],[60,'D'],[61,'A'],[62,'D']
+  ]},
   'waechterruf':{measure:4,pickup:1,plan:[[1,'F'],[3,'C'],[5,'F'],[11,'Bb'],[13,'C'],[17,'F'],[21,'F'],[25,'C'],[29,'F'],[33,'C'],[37,'F'],[39,'C'],[41,'F'],[47,'C'],[48,'C7'],[49,'F']]},
   'die-alte-moorhexe':{measure:2,pickup:2,plan:[[2,'Em'],[6,'B'],[8,'Em'],[16,'Em'],[18,'Am'],[22,'Em'],[24,'Em'],[26,'B'],[32,'Em'],[33,'Em'],[36,'D'],[38,'Em']]},
   'hab-ne-tante-aus-marokko':{measure:4,pickup:1,plan:[[1,'G'],[5,'G'],[9,'G'],[13,'D'],[17,'G'],[21,'C'],[25,'D'],[29,'G']]},
