@@ -269,13 +269,14 @@ async function load() {
       item.append(link);
       return item;
     }));
-    songIndex.hidden = songs.length < 2;
-    // Cards appear after the initial load, so the browser cannot follow a shared #slug link on its own.
-    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
-    document.querySelector('#count').textContent = `${songs.length} Lieder`;
+    songIndex.parentElement.hidden = songs.length < 2;
+    document.querySelector('#count').textContent = `${songs.length} ${songs.length === 1 ? 'Lied' : 'Lieder'}`;
     status.textContent = songs.length ? '' : 'Hier ist bald Platz für euer erstes Lied.';
     if (fallback) status.textContent = 'Begleitungen sind gerade nicht erreichbar. Die Solomelodien könnt ihr weiterhin abspielen.';
     status.hidden = songs.length > 0 && !fallback;
+    // Cards appear after the initial load, so the browser cannot follow a shared #slug link on its own.
+    const shared = songs.find(song => `#${song.slug}` === location.hash);
+    if (shared) requestAnimationFrame(() => document.getElementById(shared.slug)?.scrollIntoView());
   } catch {
     status.textContent = 'Die Liedersammlung konnte nicht geladen werden. Bitte prüfe die Verbindung und lade die Seite erneut.';
     status.setAttribute('role', 'alert');

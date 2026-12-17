@@ -8,7 +8,7 @@
 .sing-meta { margin: 4px 0 16px; font-size: 13px; color: var(--muted); }
 .view-tabs { display: flex; gap: 4px; margin-top: 22px; padding: 4px; border-radius: 999px; background: var(--soft); }
 .view-tabs button { flex: 1; min-height: 44px; border: 0; border-radius: 999px; background: transparent; color: var(--muted); font-size: 14px; font-weight: 600; cursor: pointer; }
-.view-tabs button[aria-pressed=true] { background: var(--card); color: var(--accent-dark); box-shadow: 0 1px 6px #30385f1f; }
+.view-tabs button[aria-pressed=true] { background: var(--accent); color: #fff; box-shadow: 0 2px 6px #4b579a40; }
 .view-description { min-height: 40px; margin: 10px 0 20px; font-size: 13px; color: var(--muted); }
 .sing-controls { position: sticky; top: 0; z-index: 2; padding: 10px 0; background: var(--card); }
 .lyric-viewport { position: relative; padding: 20px 14px; border-radius: 18px; overflow-wrap: break-word; scroll-margin-top: 12px; background: radial-gradient(ellipse at 100% 0, #83ced933, transparent 55%), radial-gradient(ellipse at 0 100%, #b1a4d62e, transparent 55%), var(--soft); }
