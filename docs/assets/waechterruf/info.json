@@ -1,0 +1,19 @@
+{
+  "title": "Wächterruf",
+  "source": "Aus MusicXML importiert",
+  "bpm": 104.0,
+  "instrument": "clarinet",
+  "duration_seconds": 30.0,
+  "score_duration_seconds": 30.0,
+  "quarters": 52.0,
+  "note_count": 54,
+  "transpose": 0,
+  "measure_quarters": 4.0,
+  "verse_gap_bars": 0,
+  "files": {
+    "midi": "melody.mid",
+    "musicxml": "score.musicxml",
+    "csv": "notes.csv",
+    "playback": "playback.json"
+  }
+}

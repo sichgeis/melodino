@@ -4,6 +4,7 @@ const read=path=>JSON.parse(readFileSync(path,'utf8'));
 const write=(path,data)=>writeFileSync(path,JSON.stringify(data,null,2)+'\n');
 const output='docs/arrangements';mkdirSync(output,{recursive:true});
 const curated={
+  'waechterruf':{measure:4,pickup:1,plan:[[1,'F'],[3,'C'],[5,'F'],[11,'Bb'],[13,'C'],[17,'F'],[21,'F'],[25,'C'],[29,'F'],[33,'C'],[37,'F'],[39,'C'],[41,'F'],[47,'C'],[48,'C7'],[49,'F']]},
   'die-alte-moorhexe':{measure:2,pickup:2,plan:[[2,'Em'],[6,'B'],[8,'Em'],[16,'Em'],[18,'Am'],[22,'Em'],[24,'Em'],[26,'B'],[32,'Em'],[33,'Em'],[36,'D'],[38,'Em']]},
   'hab-ne-tante-aus-marokko':{measure:4,pickup:1,plan:[[1,'G'],[5,'G'],[9,'G'],[13,'D'],[17,'G'],[21,'C'],[25,'D'],[29,'G']]},
   'ging-ein-weiblein':{measure:2,pickup:0,plan:[[0,'G'],[1,'C'],[2,'G'],[4,'D'],[6,'G'],[8,'G'],[9,'C'],[10,'G'],[12,'D'],[14,'G'],[16,'G'],[17,'C'],[18,'G'],[20,'D'],[22,'G'],[24,'G'],[25,'C'],[26,'G'],[28,'D'],[30,'G']]},

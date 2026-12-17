@@ -35,6 +35,11 @@
       "slug": "hab-ne-tante-aus-marokko",
       "url": "lyrics/hab-ne-tante-aus-marokko.json",
       "preferredVersion": "original"
+    },
+    {
+      "slug": "waechterruf",
+      "url": "lyrics/waechterruf.json",
+      "preferredVersion": "original"
     }
   ]
 }

@@ -1,0 +1,577 @@
+{
+  "schema_version": 1,
+  "title": "Wächterruf",
+  "quarters": 52,
+  "credit": "Nach einem Volkslied aus Thüringen · Liederbuch, S. 17",
+  "source": "Nach einem Volkslied aus Thüringen · Liederbuch, S. 17 · Beide Strophen nach der fotografierten Buchseite.",
+  "verses": [
+    {
+      "id": "waechter",
+      "label": "Der Wächter auf dem Turme",
+      "lines": [
+        {
+          "text": "Der Wächter auf dem Turme saß",
+          "cues": [
+            {
+              "at": 0,
+              "duration": 1,
+              "text": "Der",
+              "spaceAfter": true
+            },
+            {
+              "at": 1,
+              "duration": 1,
+              "text": "Wäch",
+              "spaceAfter": false
+            },
+            {
+              "at": 2,
+              "duration": 1,
+              "text": "ter",
+              "spaceAfter": true
+            },
+            {
+              "at": 3,
+              "duration": 1,
+              "text": "auf",
+              "spaceAfter": true
+            },
+            {
+              "at": 4,
+              "duration": 1,
+              "text": "dem",
+              "spaceAfter": true
+            },
+            {
+              "at": 5,
+              "duration": 1,
+              "text": "Tur",
+              "spaceAfter": false
+            },
+            {
+              "at": 6,
+              "duration": 1,
+              "text": "me",
+              "spaceAfter": true
+            },
+            {
+              "at": 7,
+              "duration": 1,
+              "text": "saß",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "und rief mit heller Stimme:",
+          "cues": [
+            {
+              "at": 8,
+              "duration": 1,
+              "text": "und",
+              "spaceAfter": true
+            },
+            {
+              "at": 9,
+              "duration": 1,
+              "text": "rief",
+              "spaceAfter": true
+            },
+            {
+              "at": 10,
+              "duration": 1,
+              "text": "mit",
+              "spaceAfter": true
+            },
+            {
+              "at": 11,
+              "duration": 1,
+              "text": "hel",
+              "spaceAfter": false
+            },
+            {
+              "at": 12,
+              "duration": 1,
+              "text": "ler",
+              "spaceAfter": true
+            },
+            {
+              "at": 13,
+              "duration": 4,
+              "text": "Stim",
+              "spaceAfter": false
+            },
+            {
+              "at": 17,
+              "duration": 2,
+              "text": "me:",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Ist noch einer da, der in Schlummer leit,",
+          "cues": [
+            {
+              "at": 20,
+              "duration": 0.5,
+              "text": "Ist",
+              "spaceAfter": true
+            },
+            {
+              "at": 20.5,
+              "duration": 0.5,
+              "text": "noch",
+              "spaceAfter": true
+            },
+            {
+              "at": 21,
+              "duration": 1,
+              "text": "ei",
+              "spaceAfter": false
+            },
+            {
+              "at": 22,
+              "duration": 1,
+              "text": "ner",
+              "spaceAfter": true
+            },
+            {
+              "at": 23,
+              "duration": 1,
+              "text": "da,",
+              "spaceAfter": true
+            },
+            {
+              "at": 24,
+              "duration": 0.5,
+              "text": "der",
+              "spaceAfter": true
+            },
+            {
+              "at": 24.5,
+              "duration": 0.5,
+              "text": "in",
+              "spaceAfter": true
+            },
+            {
+              "at": 25,
+              "duration": 1,
+              "text": "Schlum",
+              "spaceAfter": false
+            },
+            {
+              "at": 26,
+              "duration": 1,
+              "text": "mer",
+              "spaceAfter": true
+            },
+            {
+              "at": 27,
+              "duration": 1,
+              "text": "leit,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "er steh nur auf, es ist nun Zeit,",
+          "cues": [
+            {
+              "at": 28.5,
+              "duration": 0.5,
+              "text": "er",
+              "spaceAfter": true
+            },
+            {
+              "at": 29,
+              "duration": 1.5,
+              "text": "steh",
+              "spaceAfter": true
+            },
+            {
+              "at": 30.5,
+              "duration": 0.5,
+              "text": "nur",
+              "spaceAfter": true
+            },
+            {
+              "at": 31,
+              "duration": 1,
+              "text": "auf,",
+              "spaceAfter": true
+            },
+            {
+              "at": 32,
+              "duration": 1,
+              "text": "es",
+              "spaceAfter": true
+            },
+            {
+              "at": 33,
+              "duration": 1.5,
+              "text": "ist",
+              "spaceAfter": true
+            },
+            {
+              "at": 34.5,
+              "duration": 0.5,
+              "text": "nun",
+              "spaceAfter": true
+            },
+            {
+              "at": 35,
+              "duration": 1,
+              "text": "Zeit,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "der Tag hat sich gezeiget, gezeiget.",
+          "cues": [
+            {
+              "at": 36,
+              "duration": 1,
+              "text": "der",
+              "spaceAfter": true
+            },
+            {
+              "at": 37,
+              "duration": 1,
+              "text": "Tag",
+              "spaceAfter": true
+            },
+            {
+              "at": 38,
+              "duration": 1,
+              "text": "hat",
+              "spaceAfter": true
+            },
+            {
+              "at": 39,
+              "duration": 1,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 40,
+              "duration": 1,
+              "text": "ge",
+              "spaceAfter": false
+            },
+            {
+              "at": 41,
+              "duration": 2,
+              "text": "zei",
+              "spaceAfter": false
+            },
+            {
+              "at": 43,
+              "duration": 1,
+              "text": "get,",
+              "spaceAfter": true
+            },
+            {
+              "at": 44,
+              "duration": 1,
+              "text": "ge",
+              "spaceAfter": false
+            },
+            {
+              "at": 45,
+              "duration": 4,
+              "text": "zei",
+              "spaceAfter": false
+            },
+            {
+              "at": 49,
+              "duration": 2,
+              "text": "get.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ],
+      "historical_number": 1
+    },
+    {
+      "id": "tagwerk",
+      "label": "Drum fangt das Tagwerk hurtig an",
+      "lines": [
+        {
+          "text": "Drum fangt das Tagwerk hurtig an,",
+          "cues": [
+            {
+              "at": 0,
+              "duration": 1,
+              "text": "Drum",
+              "spaceAfter": true
+            },
+            {
+              "at": 1,
+              "duration": 1,
+              "text": "fangt",
+              "spaceAfter": true
+            },
+            {
+              "at": 2,
+              "duration": 1,
+              "text": "das",
+              "spaceAfter": true
+            },
+            {
+              "at": 3,
+              "duration": 1,
+              "text": "Tag",
+              "spaceAfter": false
+            },
+            {
+              "at": 4,
+              "duration": 1,
+              "text": "werk",
+              "spaceAfter": true
+            },
+            {
+              "at": 5,
+              "duration": 1,
+              "text": "hur",
+              "spaceAfter": false
+            },
+            {
+              "at": 6,
+              "duration": 1,
+              "text": "tig",
+              "spaceAfter": true
+            },
+            {
+              "at": 7,
+              "duration": 1,
+              "text": "an,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "ihr Leute aller Orten!",
+          "cues": [
+            {
+              "at": 8,
+              "duration": 1,
+              "text": "ihr",
+              "spaceAfter": true
+            },
+            {
+              "at": 9,
+              "duration": 1,
+              "text": "Leu",
+              "spaceAfter": false
+            },
+            {
+              "at": 10,
+              "duration": 1,
+              "text": "te",
+              "spaceAfter": true
+            },
+            {
+              "at": 11,
+              "duration": 1,
+              "text": "al",
+              "spaceAfter": false
+            },
+            {
+              "at": 12,
+              "duration": 1,
+              "text": "ler",
+              "spaceAfter": true
+            },
+            {
+              "at": 13,
+              "duration": 4,
+              "text": "Or",
+              "spaceAfter": false
+            },
+            {
+              "at": 17,
+              "duration": 2,
+              "text": "ten!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Beginnet es mit Fröhlichkeit",
+          "cues": [
+            {
+              "at": 20,
+              "duration": 1,
+              "text": "Be",
+              "spaceAfter": false
+            },
+            {
+              "at": 21,
+              "duration": 1,
+              "text": "gin",
+              "spaceAfter": false
+            },
+            {
+              "at": 22,
+              "duration": 1,
+              "text": "net",
+              "spaceAfter": true
+            },
+            {
+              "at": 23,
+              "duration": 1,
+              "text": "es",
+              "spaceAfter": true
+            },
+            {
+              "at": 24,
+              "duration": 1,
+              "text": "mit",
+              "spaceAfter": true
+            },
+            {
+              "at": 25,
+              "duration": 1,
+              "text": "Fröh",
+              "spaceAfter": false
+            },
+            {
+              "at": 26,
+              "duration": 1,
+              "text": "lich",
+              "spaceAfter": false
+            },
+            {
+              "at": 27,
+              "duration": 1,
+              "text": "keit",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "und seid zu gutem Tun bereit,",
+          "cues": [
+            {
+              "at": 28.5,
+              "duration": 0.5,
+              "text": "und",
+              "spaceAfter": true
+            },
+            {
+              "at": 29,
+              "duration": 1.5,
+              "text": "seid",
+              "spaceAfter": true
+            },
+            {
+              "at": 30.5,
+              "duration": 0.5,
+              "text": "zu",
+              "spaceAfter": true
+            },
+            {
+              "at": 31,
+              "duration": 1,
+              "text": "gu",
+              "spaceAfter": false
+            },
+            {
+              "at": 32,
+              "duration": 1,
+              "text": "tem",
+              "spaceAfter": true
+            },
+            {
+              "at": 33,
+              "duration": 1.5,
+              "text": "Tun",
+              "spaceAfter": true
+            },
+            {
+              "at": 34.5,
+              "duration": 0.5,
+              "text": "be",
+              "spaceAfter": false
+            },
+            {
+              "at": 35,
+              "duration": 1,
+              "text": "reit,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "bis dass die Sonn sich neiget, sich neiget.",
+          "cues": [
+            {
+              "at": 36,
+              "duration": 1,
+              "text": "bis",
+              "spaceAfter": true
+            },
+            {
+              "at": 37,
+              "duration": 1,
+              "text": "dass",
+              "spaceAfter": true
+            },
+            {
+              "at": 38,
+              "duration": 1,
+              "text": "die",
+              "spaceAfter": true
+            },
+            {
+              "at": 39,
+              "duration": 1,
+              "text": "Sonn",
+              "spaceAfter": true
+            },
+            {
+              "at": 40,
+              "duration": 1,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 41,
+              "duration": 2,
+              "text": "nei",
+              "spaceAfter": false
+            },
+            {
+              "at": 43,
+              "duration": 1,
+              "text": "get,",
+              "spaceAfter": true
+            },
+            {
+              "at": 44,
+              "duration": 1,
+              "text": "sich",
+              "spaceAfter": true
+            },
+            {
+              "at": 45,
+              "duration": 4,
+              "text": "nei",
+              "spaceAfter": false
+            },
+            {
+              "at": 49,
+              "duration": 2,
+              "text": "get.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ],
+      "historical_number": 2
+    }
+  ]
+}

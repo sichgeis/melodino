@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "title": "Wächterruf",
+  "bpm": 104.0,
+  "quarters": 52.0,
+  "notes": [
+    {
+      "at": 0.0,
+      "duration": 1.0,
+      "midi": 60
+    },
+    {
+      "at": 1.0,
+      "duration": 1.0,
+      "midi": 65
+    },
+    {
+      "at": 2.0,
+      "duration": 1.0,
+      "midi": 69
+    },
+    {
+      "at": 3.0,
+      "duration": 1.0,
+      "midi": 67
+    },
+    {
+      "at": 4.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 5.0,
+      "duration": 1.0,
+      "midi": 69
+    },
+    {
+      "at": 6.0,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 6.5,
+      "duration": 0.5,
+      "midi": 67
+    },
+    {
+      "at": 7.0,
+      "duration": 1.0,
+      "midi": 65
+    },
+    {
+      "at": 8.0,
+      "duration": 0.5,
+      "midi": 65
+    },
+    {
+      "at": 8.5,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 9.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 10.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 11.0,
+      "duration": 1.0,
+      "midi": 74
+    },
+    {
+      "at": 12.0,
+      "duration": 0.5,
+      "midi": 77
+    },
+    {
+      "at": 12.5,
+      "duration": 0.5,
+      "midi": 74
+    },
+    {
+      "at": 13.0,
+      "duration": 2.0,
+      "midi": 72
+    },
+    {
+      "at": 15.0,
+      "duration": 2.0,
+      "midi": 70
+    },
+    {
+      "at": 17.0,
+      "duration": 2.0,
+      "midi": 69
+    },
+    {
+      "at": 20.0,
+      "duration": 0.5,
+      "midi": 65
+    },
+    {
+      "at": 20.5,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 21.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 22.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 23.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 24.0,
+      "duration": 0.5,
+      "midi": 74
+    },
+    {
+      "at": 24.5,
+      "duration": 0.5,
+      "midi": 72
+    },
+    {
+      "at": 25.0,
+      "duration": 0.5,
+      "midi": 72
+    },
+    {
+      "at": 25.5,
+      "duration": 0.5,
+      "midi": 70
+    },
+    {
+      "at": 26.0,
+      "duration": 1.0,
+      "midi": 70
+    },
+    {
+      "at": 27.0,
+      "duration": 1.0,
+      "midi": 70
+    },
+    {
+      "at": 28.5,
+      "duration": 0.5,
+      "midi": 72
+    },
+    {
+      "at": 29.0,
+      "duration": 1.5,
+      "midi": 69
+    },
+    {
+      "at": 30.5,
+      "duration": 0.5,
+      "midi": 67
+    },
+    {
+      "at": 31.0,
+      "duration": 1.0,
+      "midi": 69
+    },
+    {
+      "at": 32.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 33.0,
+      "duration": 1.5,
+      "midi": 67
+    },
+    {
+      "at": 34.5,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 35.0,
+      "duration": 1.0,
+      "midi": 67
+    },
+    {
+      "at": 36.0,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 36.5,
+      "duration": 0.5,
+      "midi": 67
+    },
+    {
+      "at": 37.0,
+      "duration": 1.0,
+      "midi": 65
+    },
+    {
+      "at": 38.0,
+      "duration": 0.5,
+      "midi": 65
+    },
+    {
+      "at": 38.5,
+      "duration": 0.5,
+      "midi": 69
+    },
+    {
+      "at": 39.0,
+      "duration": 1.0,
+      "midi": 67
+    },
+    {
+      "at": 40.0,
+      "duration": 0.5,
+      "midi": 67
+    },
+    {
+      "at": 40.5,
+      "duration": 0.5,
+      "midi": 70
+    },
+    {
+      "at": 41.0,
+      "duration": 1.5,
+      "midi": 69
+    },
+    {
+      "at": 42.5,
+      "duration": 0.5,
+      "midi": 70
+    },
+    {
+      "at": 43.0,
+      "duration": 1.0,
+      "midi": 72
+    },
+    {
+      "at": 44.0,
+      "duration": 0.5,
+      "midi": 72
+    },
+    {
+      "at": 44.5,
+      "duration": 0.5,
+      "midi": 70
+    },
+    {
+      "at": 45.0,
+      "duration": 2.0,
+      "midi": 69
+    },
+    {
+      "at": 47.0,
+      "duration": 2.0,
+      "midi": 67
+    },
+    {
+      "at": 49.0,
+      "duration": 2.0,
+      "midi": 65
+    }
+  ]
+}
