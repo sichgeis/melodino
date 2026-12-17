@@ -47,21 +47,21 @@ Für jedes neue Lied `--verse-gap-bars 0|1|2` ausdrücklich wählen und kurz beg
 0 bei notierten Schlusspausen oder bewusst nahtlosem Anschluss; 2 nur bei begründetem
 Bedarf. Ein Auftakt allein begründet keine Pause. `measure_quarters`/`verse_gap_bars`
 steuern nur den Browser (bei wechselnder Taktart gilt der letzte Takt); keine Pausen
-in die Partitur schreiben. Mindestens zwei Strophen im Browser durchspielen.
+in die Partitur schreiben.
 
 ### Begleitung und Texte
 
 Eigene instrumentale Begleitungen sind für Hauptseite und Klanglabor beauftragt.
-Akkordpläne in `scripts/prepare-library-arrangements.mjs` pflegen und das Skript
-ausführen. Freigegebene Texte über das jeweilige `scripts/prepare-*-lyrics.mjs`
+Akkordpläne in `scripts/chord-plans.mjs` pflegen und
+`node scripts/prepare-library-arrangements.mjs` ausführen. Freigegebene Texte über das jeweilige `scripts/prepare-*-lyrics.mjs`
 erzeugen; Silben gegen die Notenpositionen prüfen.
 
-### Rendern und hinzufügen
+### Lied direkt hinzufügen
 
 1. Bestätigte Eingabe unter `examples/<lied>.json` oder `.musicxml` speichern.
-2. Kontrolle: `.venv/bin/notenstimme render examples/<lied>.json --output work/<lied> --bpm 88 --no-audio`. MIDI/MusicXML, `playback.json` und Taktlängen gegen die Vorlage prüfen.
-3. Aufnahme in den Katalog: `.venv/bin/notenstimme add examples/<lied>.json --slug <slug> --bpm 104 --instrument clarinet --verse-gap-bars 1 --no-audio`. Ein Slug steht für eine Fassung. Ohne `--no-audio` entstehen zusätzlich WAV/MP3 (Klarinette braucht FluidSynth und eine GM-SF2, siehe README); diese auf Dauer und hörbare Töne prüfen. `add` lädt nichts hoch.
-4. Prüfen (siehe unten), Browser-Wiedergabe und Strophenübergang lokal kontrollieren.
+2. Einmal exportieren, z. B. mit `.venv/bin/notenstimme add examples/<lied>.json --slug <slug> --bpm 104 --instrument clarinet --verse-gap-bars 1 --no-audio`. Ein Slug steht für eine Fassung. `add` erzeugt alle Browserdaten und Downloads lokal. Ein separater `render`-Lauf entfällt. WAV/MP3 nur auf Wunsch.
+3. Noten und Taktlängen im erzeugten `docs/assets/<slug>/notes.csv` am Foto abgleichen. Begleitungen und ggf. freigegebene Texte erzeugen und in die Kataloge aufnehmen.
+4. `npm run check:songs` prüft Begleitungen und Textpositionen gegen die Melodien. Änderungen auf unbeabsichtigte Dateien prüfen und den Lied-PR erstellen.
 
 ## Code, Tests und Dokumentation
 
@@ -77,22 +77,9 @@ erzeugen; Silben gegen die Notenpositionen prüfen.
 
 - **Issues:** GitHub-Issues für geparkte Ideen, Fehler, mehrstufige Arbeit oder offene Entscheidungen. Kleine, klare Änderungen brauchen kein Issue. Verknüpfte Issues mit `Closes #N` schließen. Keine Jira-Referenzen.
 - **Branches und PRs:** Auf einem Branch arbeiten, PR gegen `main` mit kurzer Zusammenfassung (was, warum, was geprüft oder übersprungen wurde). Squash-Merge hält `main` linear.
-- **End-to-end delivery (default):** Eine beauftragte Änderung wird bis zum Merge geliefert, außer Christian verlangt ausdrücklich nur einen PR: mit Tests umsetzen, lokal prüfen, PR öffnen, unabhängiges Code-Review (anderes Modell oder frischer Agent-Durchgang), echte Befunde beheben, erneut prüfen, grüne CI abwarten, Squash-Merge nach `main`. Neue Lieder aus einem Notenfoto laufen genauso über Branch, PR und Squash-Merge, aber ohne unabhängiges Review für reine Lieddaten; die Absicherung ist die fachliche Übertragungsprüfung, unsichere Stellen werden mit Christian geklärt. Am PR anhalten, wenn Christian eine Änderung zurückhält oder eine Entscheidung fehlt.
-- **Veröffentlichung (direct rollout):** Jeder Merge nach `main` wird nach grüner CI automatisch über `.github/workflows/pages.yml` auf GitHub Pages veröffentlicht; es gibt keine Release-Tags. Rollback per Revert-PR. Nach dem Merge den Workflow bis zum Ergebnis verfolgen und erst dann <https://sichgeis.github.io/melodino/>, `library.json`, `playback.json` und die Browser-Wiedergabe unter `/melodino/` prüfen; direkte MP3-Links nur bei erzeugten Aufnahmen. Keine erfolgreiche Veröffentlichung behaupten, solange das nicht geprüft ist.
-
-## Prüfen
-
-Vor dem PR ausführen:
-
-```sh
-.venv/bin/pytest -q
-npm test
-git diff --check
-```
-
-Bei Webänderungen zusätzlich die responsive Ansicht und Bedienelemente lokal prüfen
-(`python -m http.server 8000 --directory docs`). Übersprungene Tests ehrlich nennen;
-nie einen nicht ausgeführten Check als bestanden melden.
+- **Lieder:** Für reine Liedänderungen samt Akkordplan, Textskript und Katalogen genügt die Prüfung oben. Kein zusätzliches Review, keine vollständigen Tests, kein Probespielen. Der Lied-PR hat regulär keine CI-Prüfung und kann direkt per Squash gemergt werden.
+- **Code:** Bei Änderungen an Player, CLI, gemeinsamer Logik oder Workflows (auch zusammen mit Liedern) lokal gezielt prüfen, unabhängiges Review durch ein anderes Modell oder einen frischen Agenten einholen und Befunde beheben. Die vollständigen Tests laufen einmal am PR. Vor dem Squash-Merge grüne CI abwarten. Reine Markdown-Änderungen brauchen keine Tests.
+- **Abschluss:** Standardmäßig bis zum Merge liefern. Am PR anhalten, wenn Christian nur einen PR wünscht, eine Änderung zurückhält oder eine Entscheidung fehlt. Änderungen unter `docs/` werden auf `main` direkt über `.github/workflows/pages.yml` veröffentlicht. Den Deployment-Status verfolgen. Sobald GitHub Pages Erfolg meldet, den Link `https://sichgeis.github.io/melodino/#<slug>` teilen. Keine nachgelagerten Live-, Browser- oder Smoke-Tests. Bei Fehlern den Workflow untersuchen. Rollback per Revert-PR.
 
 ## Privatsphäre und Zugangsdaten
 
