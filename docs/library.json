@@ -243,5 +243,25 @@
     "slug": "was-muessen-das-fuer-baeume-sein-glocke",
     "measure_quarters": 2.0,
     "verse_gap_bars": 1
+  },
+  {
+    "title": "Wächterruf",
+    "source": "Aus MusicXML importiert",
+    "bpm": 104.0,
+    "instrument": "clarinet",
+    "duration_seconds": 30.0,
+    "score_duration_seconds": 30.0,
+    "quarters": 52.0,
+    "note_count": 54,
+    "transpose": 0,
+    "measure_quarters": 4.0,
+    "verse_gap_bars": 0,
+    "files": {
+      "midi": "assets/waechterruf/melody.mid",
+      "musicxml": "assets/waechterruf/score.musicxml",
+      "csv": "assets/waechterruf/notes.csv",
+      "playback": "assets/waechterruf/playback.json"
+    },
+    "slug": "waechterruf"
   }
 ]
