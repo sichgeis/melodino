@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "check:songs": "node --test tests/browser/songs.test.mjs",
     "test": "node --test tests/browser/*.test.mjs",
     "vendor": "esbuild node_modules/spessasynth_core/dist/index.js --bundle --format=esm --platform=browser --outfile=docs/vendor/spessasynth-core-4.3.22.js --legal-comments=eof"
   },

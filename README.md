@@ -23,7 +23,7 @@ keine KI-API und keinen eigenen MCP-Server. Arbeitsregeln: [AGENTS.md](AGENTS.md
 Beispielauftrag:
 
 > Übertrage dieses Notenfoto gemäß AGENTS.md. Kläre unlesbare Stellen mit mir.
-> Füge es mit 104 BPM als „mein-lied“ hinzu, veröffentliche es und prüfe den Player.
+> Füge es mit 104 BPM als „mein-lied“ hinzu, veröffentliche es und schick mir den Link.
 
 ## Einrichtung auf macOS
 
@@ -52,7 +52,6 @@ Alternativ `--soundfont /pfad/GM.sf2`. Auf Linux: `sudo apt-get install ffmpeg f
 ## CLI
 
 ```sh
-notenstimme render examples/lied.json --output work/lied --bpm 88 --no-audio
 notenstimme add examples/lied.json --slug mein-lied --bpm 104 --instrument clarinet --verse-gap-bars 1 --no-audio
 notenstimme render examples/lied.json --output work/tiefer --bpm 88 --transpose -2
 ```
@@ -119,6 +118,7 @@ mobilen Browser zuverlässig. Hintergrund:
 ## Entwicklung
 
 ```sh
+npm run check:songs                         # kurze Datenprüfung für Lieder
 .venv/bin/pytest -q
 npm test                                   # Node.js 20+
 python -m http.server 8000 --directory docs  # http://localhost:8000, nicht file://
@@ -139,10 +139,20 @@ Lizenznachweise: `THIRD_PARTY_NOTICES.md`, `docs/samples/NOTICE.txt` und `docs/v
 
 ## Veröffentlichung
 
-`.github/workflows/pages.yml` testet jeden Pull Request. Nach dem Merge nach `main`
-testet der Workflow erneut und veröffentlicht ausschließlich `docs/` auf GitHub Pages.
+Für ein neues Lied genügt ein Durchlauf mit `add --no-audio`. Nach dem Abgleich
+mit dem Foto und dem Erzeugen von Begleitung und ggf. Text prüft
+`npm run check:songs` die Kataloge, Melodien und Silbenpositionen lokal.
+Reine Lied-PRs können dann direkt per Squash zusammengeführt werden.
+Bei Codeänderungen laufen die vollständigen Tests einmal am PR
+(`.github/workflows/tests.yml`).
+
+Bei Änderungen unter `docs/` auf `main` veröffentlicht
+`.github/workflows/pages.yml` die fertige Seite direkt auf GitHub Pages.
+Mit erfolgreichem Deployment ist die Veröffentlichung abgeschlossen.
+Ein erneuter Upload lässt sich bei Bedarf manuell auslösen.
+
 Alle Pfade sind relativ und funktionieren unter `/melodino/`. Die HTML-Seiten tragen
-`noindex, nofollow`. Das ist nur eine Bitte an Suchmaschinen: Seite und Repository
+`noindex, nofollow`. Das ist nur eine Bitte an Suchmaschinen. Seite und Repository
 bleiben öffentlich.
 
 ## Dokumentation

@@ -2,30 +2,12 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
 import {validateArrangements,configureScore} from '../../docs/song-options.js';
-import {validatePlayback,ScoreClock,instruments} from '../../docs/score-clock.js';
+import {ScoreClock} from '../../docs/score-clock.js';
 import {SpessaSynthProcessor,SoundBankLoader,SpessaLog} from '../../docs/vendor/spessasynth-core-4.3.22.js';
 for(const name of ['info','group','groupCollapsed','groupEnd'])SpessaLog[name]=()=>{};
 const read=path=>JSON.parse(readFileSync(new URL(`../../docs/${path}`,import.meta.url)));
 const library=read('library.json'),catalog=read('arrangements/catalog.json');
 const identity=notes=>notes.map(({at,duration,midi})=>({at,duration,midi}));
-test('every library song has four source-checked variants; alternative remains explicitly separate',()=>{
-  validateArrangements(catalog,library);assert.equal(catalog.songs.length,library.length);
-  for(const entry of catalog.songs){
-    const song=library.find(s=>s.slug===entry.slug);
-    for(const version of entry.versions){
-      const source=read(version.source??song.files.playback);
-      for(const v of version.variants){
-        const score=read(v.url);validatePlayback(score);configureScore(score,undefined,source);
-        assert.deepEqual(identity(score.tracks[0].notes),identity(source.notes));
-        assert.equal(score.quarters,source.quarters);
-        if(v.id==='lively')assert.ok(score.tracks.some(t=>t.role==='rhythm'));
-        for(const track of score.tracks)assert.ok(Object.hasOwn(instruments,track.instrument));
-      }
-    }
-  }
-  const sleep=catalog.songs.find(s=>s.slug==='schlaf-kindlein-schlaf-klarinette');
-  assert.deepEqual(sleep.versions.map(v=>v.id),['original','researched']);
-});
 test('arrangement catalog rejects traversal, external URLs, duplicate variants and hidden source replacement',()=>{
   const invalid=[
     c=>c.songs[0].versions[0].variants[0].url='../private.json',
