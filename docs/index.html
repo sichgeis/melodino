@@ -4,25 +4,28 @@
   <meta name="robots" content="noindex, nofollow">
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#244b3e">
+  <meta name="theme-color" content="#faf9f6">
+  <link rel="icon" type="image/svg+xml" href="icon.svg">
+  <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="description" content="Melodino – kleine Melodien zum gemeinsamen Singen. Instrumentale Hörproben, ganz in eurem Tempo.">
   <title>Melodino · Zeit für ein Lied</title>
-  <link rel="stylesheet" href="style.css?v=20261016-strophes">
-  <link rel="stylesheet" href="strophes.css?v=20261031-melisma">
-  <script type="module" src="app.js?v=20261115-leading-rest"></script>
+  <link rel="stylesheet" href="style.css?v=20261217-aquarell">
+  <link rel="stylesheet" href="strophes.css?v=20261217-aquarell">
+  <script type="module" src="app.js?v=20261217-aquarell"></script>
 </head>
 <body>
-  <header class="masthead"><a class="brand" href="./" aria-label="Melodino Startseite"><span aria-hidden="true">♫</span> melodino</a><a href="experiments.html">Klangexperimente →</a></header>
+  <header class="masthead"><a class="brand" href="./" aria-label="Melodino Startseite"><img src="icon.svg" alt="" width="38" height="38"><span>melodino<span class="brand-dot">.</span></span></a><a class="nav-link" href="experiments.html">Klanglabor <span aria-hidden="true">→</span></a></header>
   <main>
     <section class="intro" aria-labelledby="welcome">
-      <span class="eyebrow">KLEINE MELODIEN. GROSSE MOMENTE.</span>
-      <h1 id="welcome">Zeit für<br>ein Lied.</h1>
+      <span class="eyebrow">Kleine Melodien. Große Momente.</span>
+      <h1 id="welcome">Zeit für<br>ein <span class="wash">Lied.</span></h1>
       <p>Die Musik spielt. Ihr singt dazu.<br>Vertraute Kinderlieder, ganz in eurem Tempo.</p>
       <div class="intro-note"><span aria-hidden="true">♪</span> Nur Instrumente. Die Stimmen bringt ihr mit.</div>
       <div class="ornament" aria-hidden="true"><span>♪</span><span>♫</span><span>♩</span></div>
     </section>
     <section class="collection" aria-labelledby="collection-title">
-      <div class="section-heading"><div><span class="eyebrow">ZUM ZUHÖREN & MITSINGEN</span><h2 id="collection-title">Eure Liedersammlung</h2></div><span id="count" class="count"></span></div>
+      <div class="section-heading"><div><span class="eyebrow">Zum Zuhören &amp; Mitsingen</span><h2 id="collection-title">Eure Liedersammlung</h2></div><span id="count" class="count"></span></div>
+      <nav class="song-index-nav" aria-label="Alle Lieder"><ul id="song-index" class="song-index" hidden></ul></nav>
       <p id="status" role="status">Die Lieder werden geladen …</p>
       <div id="songs" class="songs"></div>
       <noscript>Bitte JavaScript aktivieren, um die Liedersammlung zu laden. Die Dateien sind auch über <a href="library.json">den Katalog</a> erreichbar.</noscript>
@@ -36,6 +39,6 @@
     </details>
     <aside class="tip"><span aria-hidden="true">↺</span><p><strong>Einmal ist manchmal nicht genug.</strong><br>Wählt eure Textstrophen – die Musik spielt passend dazu. Bei Liedern ohne Text bestimmt ihr die Wiederholungen selbst. Wählt euren Klang und die Atemzeit zwischen den Strophen.</p></aside>
   </main>
-  <footer><a class="brand" href="./">♫ melodino</a><p>Aus Noten werden gemeinsame Momente.</p><span>Mit Ruhe gemacht. Zum Mitsingen gedacht.</span><p class="credits">Instrumentenklänge: FluidR3 GM · Synthesizer: SpessaSynth. <a href="samples/NOTICE.txt">Lizenzen</a></p></footer>
+  <footer><a class="brand" href="./" aria-label="Melodino Startseite"><img src="icon.svg" alt="" width="30" height="30"><span>melodino<span class="brand-dot">.</span></span></a><p>Aus Noten werden gemeinsame Momente.</p><span>Mit Ruhe gemacht. Zum Mitsingen gedacht.</span><p class="credits">Instrumentenklänge: FluidR3 GM · Synthesizer: SpessaSynth. <a href="samples/NOTICE.txt">Lizenzen</a></p></footer>
 </body>
 </html>

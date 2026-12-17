@@ -5,6 +5,7 @@ import {player} from './player.js?v=20261031-melisma';
 import {instruments} from './score-clock.js?v=20261016-strophes';
 const root = document.querySelector('#songs');
 const status = document.querySelector('#status');
+const songIndex = document.querySelector('#song-index');
 const filenames = {mp3: 'melody.mp3', wav: 'melody.wav', midi: 'melody.mid', musicxml: 'score.musicxml', csv: 'notes.csv', playback: 'playback.json'};
 const labels = {mp3: 'MP3', wav: 'WAV', midi: 'MIDI', musicxml: 'MusicXML', csv: 'Notenliste'};
 function element(tag, className, text) {
@@ -44,9 +45,9 @@ function card(song, arrangement, textInfo) {
   article.id = song.slug;
   const top = element('div', 'song-top');
   const badge = element('div', 'instrument');
-  const icon = element('span', 'instrument-icon', '♪');
+  const icon = element('span', 'instrument-icon', textInfo?.data ? '♫' : '♪');
   icon.setAttribute('aria-hidden', 'true');
-  badge.append(icon, element('span', '', 'LIVE-INSTRUMENTE'));
+  badge.append(icon, element('span', '', textInfo?.data ? 'Mit Liedtext' : 'Instrumental'));
   const versionBadge = element('span', 'edition', 'Recherchierte Melodie');
   versionBadge.hidden = true;
   top.append(badge, versionBadge);
@@ -262,6 +263,15 @@ async function load() {
       }));
     } catch { for(const song of songs)texts.set(song.slug,{error:true}); }
     root.replaceChildren(...songs.map(song => card(song, arrangements?.songs.find(entry => entry.slug === song.slug),texts.get(song.slug))));
+    songIndex.replaceChildren(...songs.map(song => {
+      const item = element('li'), link = element('a', '', song.title);
+      link.href = `#${song.slug}`;
+      item.append(link);
+      return item;
+    }));
+    songIndex.hidden = songs.length < 2;
+    // Cards appear after the initial load, so the browser cannot follow a shared #slug link on its own.
+    if (location.hash) document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView();
     document.querySelector('#count').textContent = `${songs.length} Lieder`;
     status.textContent = songs.length ? '' : 'Hier ist bald Platz für euer erstes Lied.';
     if (fallback) status.textContent = 'Begleitungen sind gerade nicht erreichbar. Die Solomelodien könnt ihr weiterhin abspielen.';
