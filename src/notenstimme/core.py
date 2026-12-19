@@ -1,6 +1,7 @@
 """Validated concert-pitch scores, deterministic audio and portable exports."""
 from __future__ import annotations
 
+import copy
 import csv
 import json
 import math
@@ -96,7 +97,8 @@ def load_song(path: Path) -> Song:
 
 
 def prepare(song: Song, bpm: float | None, voice: str, transpose: int):
-    score = song.score.transpose(transpose)
+    # music21 can respell even a zero-semitone transposition (F minor as E-sharp minor).
+    score = song.score.transpose(transpose) if transpose else copy.deepcopy(song.score)
     marks = list(score.recurse().getElementsByClass(tempo.MetronomeMark))
     default_bpm = marks[0].getQuarterBPM() if marks else 88
     bpm = positive(bpm if bpm is not None else (default_bpm or 88), 'Tempo')

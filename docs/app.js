@@ -1,7 +1,8 @@
-import {createStrophePanel,validateTextCatalog} from './strophe-panel.js?v=20261115-leading-rest';
-import {validateLyrics} from './lyric-timing.js?v=20261115-leading-rest';
+import {verseSequence,sequencePosition} from './verse-sequence.js';
+import {createStrophePanel,validateTextCatalog} from './strophe-panel.js?v=20261219-verse';
+import {validateLyrics} from './lyric-timing.js?v=20261219-verse';
 import {validateArrangements} from './song-options.js?v=20261016-strophes';
-import {player} from './player.js?v=20261031-melisma';
+import {player} from './player.js?v=20261219-verse';
 import {instruments} from './score-clock.js?v=20261016-strophes';
 const root = document.querySelector('#songs');
 const status = document.querySelector('#status');
@@ -65,7 +66,9 @@ function card(song, arrangement, textInfo) {
   const verses = selectField('Strophen', [['1','1 Strophe'],['2','2 Strophen'],['3','3 Strophen'],['4','4 Strophen'],['infinite','Endlos ↻']]);
   const gap = selectField('Strophenpause', [['0','keine'],['1','1 Takt'],['2','2 Takte']]);
   gap.select.value = String(song.verse_gap_bars ?? 0);gap.select.disabled = !song.measure_quarters;
-  let lyricPanel;
+  let lyricPanel, sequence;
+  let state = 'idle', verse = 1, inGap = false;
+  const canPlan = () => !['playing','paused','loading'].includes(state);
   const automaticCount = element('p','automatic-count');
   if (textInfo?.data) lyricPanel = createStrophePanel(textInfo.data,textInfo.source,()=>{
     player.stop(article);updateTempo();display({state:'idle'});
@@ -93,7 +96,10 @@ function card(song, arrangement, textInfo) {
     player.mix(article,Number(mix.value)/100,melody.checked,rhythm.checked,accompaniment.checked);
   }
   for (const input of [melody,accompaniment,rhythm]) input.addEventListener('change',updateMix);
-  mix.addEventListener('input',updateMix);updateMix();
+  mix.addEventListener('input',updateMix);
+  for (const input of [accompaniment,mix]) input.addEventListener('input',()=>{
+    if (sequence && canPlan()) updateTempo();
+  });
   function updateStyle() {
     player.stop(article);
     versionBadge.hidden = version.select.value !== 'researched';
@@ -106,7 +112,7 @@ function card(song, arrangement, textInfo) {
     if (!backing) melody.checked = true;
   }
   instrument.select.addEventListener('change',updateStyle);
-  style.select.addEventListener('change',updateStyle);
+  style.select.addEventListener('change',()=>{updateStyle();updateTempo();});
   version.select.addEventListener('change',updateStyle);
   updateStyle();
   const tempoLabel = element('label', 'tempo-label');
@@ -123,7 +129,13 @@ function card(song, arrangement, textInfo) {
     const value = Number(bpm.value);
     bpmText.textContent = `${value} Viertel / Minute`;
     const count = lyricPanel?.count;
-    const quarters = count === undefined ? song.quarters : count*song.quarters+Math.max(0,count-1)*Number(gap.select.value)*(song.measure_quarters??0);
+    const pause = Number(gap.select.value)*(song.measure_quarters??0);
+    if (lyricPanel?.sections && canPlan()) {
+      const withBacking = !accompaniment.disabled && accompaniment.checked && Number(mix.value) > 0;
+      sequence = verseSequence(lyricPanel.sections, pause, withBacking);
+      progress.max = sequence.quarters || 1;
+    }
+    const quarters = sequence?.quarters ?? (count === undefined ? song.quarters : count*song.quarters+Math.max(0,count-1)*pause);
     const seconds = Math.round(quarters * 60 / value);
     automaticCount.textContent = `${count ?? 0} Textstrophen · automatisch`;
     meta.textContent = `${Math.floor(seconds / 60)}:${String(seconds % 60).padStart(2, '0')} Min.${count === undefined ? ' pro Strophe' : ' insgesamt'} · Originaltonhöhe`;
@@ -138,7 +150,6 @@ function card(song, arrangement, textInfo) {
     speed.append(button);
   }
   bpm.addEventListener('input', updateTempo);
-  updateTempo();
   const tempoRow = element('div', 'tempo-row');
   tempoRow.append(tempoLabel, speed);
   settings.append(extraFields, tempoRow, toggles, mixLabel, mixHint);
@@ -154,24 +165,29 @@ function card(song, arrangement, textInfo) {
   const progress = element('progress');
   progress.max = song.quarters;
   progress.value = 0;
-  progress.setAttribute('aria-label', 'Fortschritt der Strophe');
-  let state = 'idle', verse = 1, inGap = false;
+  progress.setAttribute('aria-label', lyricPanel?.sections ? 'Fortschritt des Liedes' : 'Fortschritt der Strophe');
+  updateMix();
+  updateTempo();
   function display(update) {
     const previous = state;
     state = update.state;
+    if (sequence && canPlan()) updateTempo();
     if (state === 'playing' && previous === 'loading') updateMix();
+    if (update.quarter !== undefined) {
+      progress.value = update.quarter;
+      if (sequence?.sections.length) update = {...update,...sequencePosition(sequence, update.quarter)};
+    }
     if (update.inGap !== undefined) inGap = update.inGap;
     if (['idle', 'finished', 'loading'].includes(state)) inGap = false;
     article.dataset.state = state;
     if (update.verse) verse = update.verse;
-    if (update.quarter !== undefined) progress.value = update.quarter;
     if (state === 'idle') { progress.value = 0; verse = 1; }
-    if (state === 'finished') progress.value = song.quarters;
+    if (state === 'finished') progress.value = progress.max;
     play.textContent = {idle: '▶ Abspielen', loading: 'Klänge laden …', playing: 'Ⅱ Pause', paused: '▶ Fortsetzen', finished: '▶ Noch einmal', error: '▶ Erneut versuchen'}[state];
     play.disabled = state === 'loading' || lyricPanel?.count === 0;
     stop.disabled = ['idle', 'error'].includes(state);
     message.classList.toggle('error', state === 'error');
-    const text = update.message || {idle: 'Bereit zum Mitsingen.', loading: 'Klang wird einmalig geladen …', playing: inGap ? 'Strophenpause · Zeit zum Atmen.' : 'Die Musik spielt.', paused: 'Pausiert.', finished: 'Fertig gesungen.', error: 'Der Klang konnte nicht geladen werden.'}[state];
+    const text = update.message || {idle: 'Bereit zum Mitsingen.', loading: 'Klang wird einmalig geladen …', playing: inGap ? 'Strophenpause · Zeit zum Atmen.' : update.passage || 'Die Musik spielt.', paused: 'Pausiert.', finished: 'Fertig gesungen.', error: 'Der Klang konnte nicht geladen werden.'}[state];
     if (message.textContent !== text) message.textContent = text;
     lyricPanel?.update(update);
     position.textContent = !lyricPanel && ['playing', 'paused', 'finished'].includes(state)
@@ -192,8 +208,8 @@ function card(song, arrangement, textInfo) {
         melodyInstrument: instrument.select.value === 'auto' ? undefined : instrument.select.value,
         backing: Number(mix.value)/100, melody: melody.checked,
         accompaniment: accompaniment.checked, rhythm: rhythm.checked,
-        gapQuarters: Number(gap.select.value)*(song.measure_quarters ?? 0),bpm:Number(bpm.value),
-        reportHz:lyricPanel?30:5,verses:lyricPanel ? lyricPanel.count : verses.select.value === 'infinite' ? Infinity : Number(verses.select.value)}, display);
+        sequence, gapQuarters: sequence ? 0 : Number(gap.select.value)*(song.measure_quarters ?? 0),bpm:Number(bpm.value),
+        reportHz:lyricPanel?30:5,verses:sequence ? 1 : lyricPanel ? lyricPanel.count : verses.select.value === 'infinite' ? Infinity : Number(verses.select.value)}, display);
     }
   });
   stop.addEventListener('click', () => player.stop(article));

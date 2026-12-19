@@ -1,0 +1,1585 @@
+{
+  "schema_version": 1,
+  "title": "Baju, bajuschki, baju",
+  "quarters": 176,
+  "credit": "Russisches Wiegenlied, traditionell · Deutsche Aussprachehilfe nach Elena Danko, „Wiegenlieder aus aller Welt“ (Liederprojekt, Carus / SWR2).",
+  "verses": [
+    {
+      "id": "abend",
+      "label": "Abend",
+      "start": 0,
+      "end": 36,
+      "performance_note": "Der Akzent zeigt die Betonung. Singt „j“ wie in „ja“ und „y“ wie ein dunkles i.",
+      "lines": [
+        {
+          "text": "Báju, bájuschki, báju!",
+          "cues": [
+            {
+              "at": 4,
+              "duration": 0.5,
+              "text": "Bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 4.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 5,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 5.5,
+              "duration": 0.5,
+              "text": "jusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 6,
+              "duration": 0.5,
+              "text": "ki,",
+              "spaceAfter": true
+            },
+            {
+              "at": 6.5,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 7,
+              "duration": 1,
+              "text": "ju!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Wa lasórjewam krajú",
+          "cues": [
+            {
+              "at": 8,
+              "duration": 0.5,
+              "text": "Wa",
+              "spaceAfter": true
+            },
+            {
+              "at": 8.5,
+              "duration": 0.5,
+              "text": "la",
+              "spaceAfter": false
+            },
+            {
+              "at": 9,
+              "duration": 0.5,
+              "text": "sór",
+              "spaceAfter": false
+            },
+            {
+              "at": 9.5,
+              "duration": 0.5,
+              "text": "je",
+              "spaceAfter": false
+            },
+            {
+              "at": 10,
+              "duration": 0.5,
+              "text": "wam",
+              "spaceAfter": true
+            },
+            {
+              "at": 10.5,
+              "duration": 0.5,
+              "text": "kra",
+              "spaceAfter": false
+            },
+            {
+              "at": 11,
+              "duration": 1,
+              "text": "jú",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "sónze sjéla, skrýlas protsch,",
+          "cues": [
+            {
+              "at": 12,
+              "duration": 0.5,
+              "text": "són",
+              "spaceAfter": false
+            },
+            {
+              "at": 12.5,
+              "duration": 0.5,
+              "text": "ze",
+              "spaceAfter": true
+            },
+            {
+              "at": 13,
+              "duration": 0.5,
+              "text": "sjé",
+              "spaceAfter": false
+            },
+            {
+              "at": 13.5,
+              "duration": 0.5,
+              "text": "la,",
+              "spaceAfter": true
+            },
+            {
+              "at": 14,
+              "duration": 0.5,
+              "text": "skrý",
+              "spaceAfter": false
+            },
+            {
+              "at": 14.5,
+              "duration": 0.5,
+              "text": "las",
+              "spaceAfter": true
+            },
+            {
+              "at": 15,
+              "duration": 1,
+              "text": "protsch,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "djen ugás, nastála notsch.",
+          "cues": [
+            {
+              "at": 16,
+              "duration": 0.5,
+              "text": "djen",
+              "spaceAfter": true
+            },
+            {
+              "at": 16.5,
+              "duration": 0.5,
+              "text": "u",
+              "spaceAfter": false
+            },
+            {
+              "at": 17,
+              "duration": 0.5,
+              "text": "gás,",
+              "spaceAfter": true
+            },
+            {
+              "at": 17.5,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": false
+            },
+            {
+              "at": 18,
+              "duration": 0.5,
+              "text": "stá",
+              "spaceAfter": false
+            },
+            {
+              "at": 18.5,
+              "duration": 0.5,
+              "text": "la",
+              "spaceAfter": true
+            },
+            {
+              "at": 19,
+              "duration": 1,
+              "text": "notsch.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Ah …",
+          "cues": [
+            {
+              "at": 20,
+              "duration": 4,
+              "text": "Ah …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Djen ugás, nastála notsch.",
+          "cues": [
+            {
+              "at": 24,
+              "duration": 0.5,
+              "text": "Djen",
+              "spaceAfter": true
+            },
+            {
+              "at": 24.5,
+              "duration": 0.5,
+              "text": "u",
+              "spaceAfter": false
+            },
+            {
+              "at": 25,
+              "duration": 0.5,
+              "text": "gás,",
+              "spaceAfter": true
+            },
+            {
+              "at": 25.5,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": false
+            },
+            {
+              "at": 26,
+              "duration": 0.5,
+              "text": "stá",
+              "spaceAfter": false
+            },
+            {
+              "at": 26.5,
+              "duration": 0.5,
+              "text": "la",
+              "spaceAfter": true
+            },
+            {
+              "at": 27,
+              "duration": 1,
+              "text": "notsch.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Ah …",
+          "cues": [
+            {
+              "at": 28,
+              "duration": 4,
+              "text": "Ah …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Djen ugás, nastála notsch.",
+          "cues": [
+            {
+              "at": 32,
+              "duration": 0.5,
+              "text": "Djen",
+              "spaceAfter": true
+            },
+            {
+              "at": 32.5,
+              "duration": 0.5,
+              "text": "u",
+              "spaceAfter": false
+            },
+            {
+              "at": 33,
+              "duration": 0.5,
+              "text": "gás,",
+              "spaceAfter": true
+            },
+            {
+              "at": 33.5,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": false
+            },
+            {
+              "at": 34,
+              "duration": 0.5,
+              "text": "stá",
+              "spaceAfter": false
+            },
+            {
+              "at": 34.5,
+              "duration": 0.5,
+              "text": "la",
+              "spaceAfter": true
+            },
+            {
+              "at": 35,
+              "duration": 1,
+              "text": "notsch.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sterne",
+      "label": "Sterne",
+      "start": 36,
+      "interludeAt": 60,
+      "end": 68,
+      "performance_note": "Bindet das einzelne w an das nächste Wort. Sprecht „sh“ wie das J in „Journal“.",
+      "lines": [
+        {
+          "text": "Tischiná w lugách, w lessách,",
+          "cues": [
+            {
+              "at": 36,
+              "duration": 0.5,
+              "text": "Ti",
+              "spaceAfter": false
+            },
+            {
+              "at": 36.5,
+              "duration": 0.5,
+              "text": "schi",
+              "spaceAfter": false
+            },
+            {
+              "at": 37,
+              "duration": 0.5,
+              "text": "ná",
+              "spaceAfter": true
+            },
+            {
+              "at": 37.5,
+              "duration": 0.5,
+              "text": "w lu",
+              "spaceAfter": false
+            },
+            {
+              "at": 38,
+              "duration": 0.5,
+              "text": "gách,",
+              "spaceAfter": true
+            },
+            {
+              "at": 38.5,
+              "duration": 0.5,
+              "text": "w les",
+              "spaceAfter": false
+            },
+            {
+              "at": 39,
+              "duration": 1,
+              "text": "sách,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "swjósdy chódjat w nebessách,",
+          "cues": [
+            {
+              "at": 40,
+              "duration": 0.5,
+              "text": "swjós",
+              "spaceAfter": false
+            },
+            {
+              "at": 40.5,
+              "duration": 0.5,
+              "text": "dy",
+              "spaceAfter": true
+            },
+            {
+              "at": 41,
+              "duration": 0.5,
+              "text": "chó",
+              "spaceAfter": false
+            },
+            {
+              "at": 41.5,
+              "duration": 0.5,
+              "text": "djat",
+              "spaceAfter": true
+            },
+            {
+              "at": 42,
+              "duration": 0.5,
+              "text": "w ne",
+              "spaceAfter": false
+            },
+            {
+              "at": 42.5,
+              "duration": 0.5,
+              "text": "bes",
+              "spaceAfter": false
+            },
+            {
+              "at": 43,
+              "duration": 1,
+              "text": "sách,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "i dudít im wa rashók",
+          "cues": [
+            {
+              "at": 44,
+              "duration": 0.5,
+              "text": "i",
+              "spaceAfter": true
+            },
+            {
+              "at": 44.5,
+              "duration": 0.5,
+              "text": "du",
+              "spaceAfter": false
+            },
+            {
+              "at": 45,
+              "duration": 0.5,
+              "text": "dít",
+              "spaceAfter": true
+            },
+            {
+              "at": 45.5,
+              "duration": 0.5,
+              "text": "im",
+              "spaceAfter": true
+            },
+            {
+              "at": 46,
+              "duration": 0.5,
+              "text": "wa",
+              "spaceAfter": true
+            },
+            {
+              "at": 46.5,
+              "duration": 0.5,
+              "text": "ra",
+              "spaceAfter": false
+            },
+            {
+              "at": 47,
+              "duration": 1,
+              "text": "shók",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "tíchij méssjaz-pastuschók.",
+          "cues": [
+            {
+              "at": 48,
+              "duration": 0.5,
+              "text": "tí",
+              "spaceAfter": false
+            },
+            {
+              "at": 48.5,
+              "duration": 0.5,
+              "text": "chij",
+              "spaceAfter": true
+            },
+            {
+              "at": 49,
+              "duration": 0.5,
+              "text": "més",
+              "spaceAfter": false
+            },
+            {
+              "at": 49.5,
+              "duration": 0.5,
+              "text": "sjaz-",
+              "spaceAfter": false
+            },
+            {
+              "at": 50,
+              "duration": 0.5,
+              "text": "pa",
+              "spaceAfter": false
+            },
+            {
+              "at": 50.5,
+              "duration": 0.5,
+              "text": "stu",
+              "spaceAfter": false
+            },
+            {
+              "at": 51,
+              "duration": 1,
+              "text": "schók.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Ah …",
+          "cues": [
+            {
+              "at": 52,
+              "duration": 4,
+              "text": "Ah …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Tíchij méssjaz-pastuschók.",
+          "cues": [
+            {
+              "at": 56,
+              "duration": 0.5,
+              "text": "Tí",
+              "spaceAfter": false
+            },
+            {
+              "at": 56.5,
+              "duration": 0.5,
+              "text": "chij",
+              "spaceAfter": true
+            },
+            {
+              "at": 57,
+              "duration": 0.5,
+              "text": "més",
+              "spaceAfter": false
+            },
+            {
+              "at": 57.5,
+              "duration": 0.5,
+              "text": "sjaz-",
+              "spaceAfter": false
+            },
+            {
+              "at": 58,
+              "duration": 0.5,
+              "text": "pa",
+              "spaceAfter": false
+            },
+            {
+              "at": 58.5,
+              "duration": 0.5,
+              "text": "stu",
+              "spaceAfter": false
+            },
+            {
+              "at": 59,
+              "duration": 1,
+              "text": "schók.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "haeschen",
+      "label": "Häschen",
+      "start": 68,
+      "interludeAt": 84,
+      "end": 100,
+      "performance_note": "Zieht „sín“ und „rín“ jeweils über zwei Töne.",
+      "lines": [
+        {
+          "text": "Báju, báju, sá-in-ka,",
+          "cues": [
+            {
+              "at": 68,
+              "duration": 0.5,
+              "text": "Bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 68.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 69,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 69.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 70,
+              "duration": 0.5,
+              "text": "sá-",
+              "spaceAfter": false
+            },
+            {
+              "at": 70.5,
+              "duration": 0.5,
+              "text": "in-",
+              "spaceAfter": false
+            },
+            {
+              "at": 71,
+              "duration": 1,
+              "text": "ka,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "nje pará li bá-in-ki?",
+          "cues": [
+            {
+              "at": 72,
+              "duration": 0.5,
+              "text": "nje",
+              "spaceAfter": true
+            },
+            {
+              "at": 72.5,
+              "duration": 0.5,
+              "text": "pa",
+              "spaceAfter": false
+            },
+            {
+              "at": 73,
+              "duration": 0.5,
+              "text": "rá",
+              "spaceAfter": true
+            },
+            {
+              "at": 73.5,
+              "duration": 0.5,
+              "text": "li",
+              "spaceAfter": true
+            },
+            {
+              "at": 74,
+              "duration": 0.5,
+              "text": "bá-",
+              "spaceAfter": false
+            },
+            {
+              "at": 74.5,
+              "duration": 0.5,
+              "text": "in-",
+              "spaceAfter": false
+            },
+            {
+              "at": 75,
+              "duration": 1,
+              "text": "ki?",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Sájke pad assínku,",
+          "cues": [
+            {
+              "at": 76,
+              "duration": 0.5,
+              "text": "Sáj",
+              "spaceAfter": false
+            },
+            {
+              "at": 76.5,
+              "duration": 0.5,
+              "text": "ke",
+              "spaceAfter": true
+            },
+            {
+              "at": 77,
+              "duration": 0.5,
+              "text": "pad",
+              "spaceAfter": true
+            },
+            {
+              "at": 77.5,
+              "duration": 0.5,
+              "text": "as",
+              "spaceAfter": false
+            },
+            {
+              "at": 78,
+              "duration": 1,
+              "text": "sín",
+              "spaceAfter": false
+            },
+            {
+              "at": 79,
+              "duration": 1,
+              "text": "ku,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "djétke na perínku.",
+          "cues": [
+            {
+              "at": 80,
+              "duration": 0.5,
+              "text": "djét",
+              "spaceAfter": false
+            },
+            {
+              "at": 80.5,
+              "duration": 0.5,
+              "text": "ke",
+              "spaceAfter": true
+            },
+            {
+              "at": 81,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": true
+            },
+            {
+              "at": 81.5,
+              "duration": 0.5,
+              "text": "pe",
+              "spaceAfter": false
+            },
+            {
+              "at": 82,
+              "duration": 1,
+              "text": "rín",
+              "spaceAfter": false
+            },
+            {
+              "at": 83,
+              "duration": 1,
+              "text": "ku.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "schlaf",
+      "label": "Schlaf, mein Kind",
+      "start": 100,
+      "end": 132,
+      "performance_note": "Singt das s in „spi“ und „spat“ wie in „Wasser“.",
+      "lines": [
+        {
+          "text": "Slátka spi, rebjónak moj,",
+          "cues": [
+            {
+              "at": 100,
+              "duration": 0.5,
+              "text": "Slát",
+              "spaceAfter": false
+            },
+            {
+              "at": 100.5,
+              "duration": 0.5,
+              "text": "ka",
+              "spaceAfter": true
+            },
+            {
+              "at": 101,
+              "duration": 0.5,
+              "text": "spi,",
+              "spaceAfter": true
+            },
+            {
+              "at": 101.5,
+              "duration": 0.5,
+              "text": "reb",
+              "spaceAfter": false
+            },
+            {
+              "at": 102,
+              "duration": 0.5,
+              "text": "jó",
+              "spaceAfter": false
+            },
+            {
+              "at": 102.5,
+              "duration": 0.5,
+              "text": "nak",
+              "spaceAfter": true
+            },
+            {
+              "at": 103,
+              "duration": 1,
+              "text": "moj,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "gláski paskaréj sakrój.",
+          "cues": [
+            {
+              "at": 104,
+              "duration": 0.5,
+              "text": "glás",
+              "spaceAfter": false
+            },
+            {
+              "at": 104.5,
+              "duration": 0.5,
+              "text": "ki",
+              "spaceAfter": true
+            },
+            {
+              "at": 105,
+              "duration": 0.5,
+              "text": "pas",
+              "spaceAfter": false
+            },
+            {
+              "at": 105.5,
+              "duration": 0.5,
+              "text": "ka",
+              "spaceAfter": false
+            },
+            {
+              "at": 106,
+              "duration": 0.5,
+              "text": "réj",
+              "spaceAfter": true
+            },
+            {
+              "at": 106.5,
+              "duration": 0.5,
+              "text": "sa",
+              "spaceAfter": false
+            },
+            {
+              "at": 107,
+              "duration": 1,
+              "text": "krój.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Báju, báju, ptjéntschik, spat!",
+          "cues": [
+            {
+              "at": 108,
+              "duration": 0.5,
+              "text": "Bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 108.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 109,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 109.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 110,
+              "duration": 0.5,
+              "text": "ptjén",
+              "spaceAfter": false
+            },
+            {
+              "at": 110.5,
+              "duration": 0.5,
+              "text": "tschik,",
+              "spaceAfter": true
+            },
+            {
+              "at": 111,
+              "duration": 1,
+              "text": "spat!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Búdu ja tebjá katschát.",
+          "cues": [
+            {
+              "at": 112,
+              "duration": 0.5,
+              "text": "Bú",
+              "spaceAfter": false
+            },
+            {
+              "at": 112.5,
+              "duration": 0.5,
+              "text": "du",
+              "spaceAfter": true
+            },
+            {
+              "at": 113,
+              "duration": 0.5,
+              "text": "ja",
+              "spaceAfter": true
+            },
+            {
+              "at": 113.5,
+              "duration": 0.5,
+              "text": "teb",
+              "spaceAfter": false
+            },
+            {
+              "at": 114,
+              "duration": 0.5,
+              "text": "já",
+              "spaceAfter": true
+            },
+            {
+              "at": 114.5,
+              "duration": 0.5,
+              "text": "ka",
+              "spaceAfter": false
+            },
+            {
+              "at": 115,
+              "duration": 1,
+              "text": "tschát.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Ah …",
+          "cues": [
+            {
+              "at": 116,
+              "duration": 4,
+              "text": "Ah …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Búdu ja tebjá katschát.",
+          "cues": [
+            {
+              "at": 120,
+              "duration": 0.5,
+              "text": "Bú",
+              "spaceAfter": false
+            },
+            {
+              "at": 120.5,
+              "duration": 0.5,
+              "text": "du",
+              "spaceAfter": true
+            },
+            {
+              "at": 121,
+              "duration": 0.5,
+              "text": "ja",
+              "spaceAfter": true
+            },
+            {
+              "at": 121.5,
+              "duration": 0.5,
+              "text": "teb",
+              "spaceAfter": false
+            },
+            {
+              "at": 122,
+              "duration": 0.5,
+              "text": "já",
+              "spaceAfter": true
+            },
+            {
+              "at": 122.5,
+              "duration": 0.5,
+              "text": "ka",
+              "spaceAfter": false
+            },
+            {
+              "at": 123,
+              "duration": 1,
+              "text": "tschát.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Báju, baj, báju, baj!",
+          "cues": [
+            {
+              "at": 124,
+              "duration": 0.5,
+              "text": "Bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 124.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 125,
+              "duration": 1,
+              "text": "baj,",
+              "spaceAfter": true
+            },
+            {
+              "at": 126,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 126.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 127,
+              "duration": 1,
+              "text": "baj!",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Búdu ja tebjá katschát.",
+          "cues": [
+            {
+              "at": 128,
+              "duration": 0.5,
+              "text": "Bú",
+              "spaceAfter": false
+            },
+            {
+              "at": 128.5,
+              "duration": 0.5,
+              "text": "du",
+              "spaceAfter": true
+            },
+            {
+              "at": 129,
+              "duration": 0.5,
+              "text": "ja",
+              "spaceAfter": true
+            },
+            {
+              "at": 129.5,
+              "duration": 0.5,
+              "text": "teb",
+              "spaceAfter": false
+            },
+            {
+              "at": 130,
+              "duration": 0.5,
+              "text": "já",
+              "spaceAfter": true
+            },
+            {
+              "at": 130.5,
+              "duration": 0.5,
+              "text": "ka",
+              "spaceAfter": false
+            },
+            {
+              "at": 131,
+              "duration": 1,
+              "text": "tschát.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "woelfchen",
+      "label": "Wölfchen",
+      "start": 132,
+      "end": 148,
+      "performance_note": "Sprecht „s-ch“ getrennt.",
+      "lines": [
+        {
+          "text": "Báju, bájuschki, báju,",
+          "cues": [
+            {
+              "at": 132,
+              "duration": 0.5,
+              "text": "Bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 132.5,
+              "duration": 0.5,
+              "text": "ju,",
+              "spaceAfter": true
+            },
+            {
+              "at": 133,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 133.5,
+              "duration": 0.5,
+              "text": "jusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 134,
+              "duration": 0.5,
+              "text": "ki,",
+              "spaceAfter": true
+            },
+            {
+              "at": 134.5,
+              "duration": 0.5,
+              "text": "bá",
+              "spaceAfter": false
+            },
+            {
+              "at": 135,
+              "duration": 1,
+              "text": "ju,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "nje lashíssja na krajú.",
+          "cues": [
+            {
+              "at": 136,
+              "duration": 0.5,
+              "text": "nje",
+              "spaceAfter": true
+            },
+            {
+              "at": 136.5,
+              "duration": 0.5,
+              "text": "la",
+              "spaceAfter": false
+            },
+            {
+              "at": 137,
+              "duration": 0.5,
+              "text": "shís",
+              "spaceAfter": false
+            },
+            {
+              "at": 137.5,
+              "duration": 0.5,
+              "text": "sja",
+              "spaceAfter": true
+            },
+            {
+              "at": 138,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": true
+            },
+            {
+              "at": 138.5,
+              "duration": 0.5,
+              "text": "kra",
+              "spaceAfter": false
+            },
+            {
+              "at": 139,
+              "duration": 1,
+              "text": "jú.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Pridjót sjérenkij waltschók,",
+          "cues": [
+            {
+              "at": 140,
+              "duration": 0.5,
+              "text": "Pri",
+              "spaceAfter": false
+            },
+            {
+              "at": 140.5,
+              "duration": 0.5,
+              "text": "djót",
+              "spaceAfter": true
+            },
+            {
+              "at": 141,
+              "duration": 0.5,
+              "text": "sjé",
+              "spaceAfter": false
+            },
+            {
+              "at": 141.5,
+              "duration": 0.5,
+              "text": "ren",
+              "spaceAfter": false
+            },
+            {
+              "at": 142,
+              "duration": 0.5,
+              "text": "kij",
+              "spaceAfter": true
+            },
+            {
+              "at": 142.5,
+              "duration": 0.5,
+              "text": "wal",
+              "spaceAfter": false
+            },
+            {
+              "at": 143,
+              "duration": 1,
+              "text": "tschók,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "tebjá s-chwátit sa batschók.",
+          "cues": [
+            {
+              "at": 144,
+              "duration": 0.5,
+              "text": "teb",
+              "spaceAfter": false
+            },
+            {
+              "at": 144.5,
+              "duration": 0.5,
+              "text": "já",
+              "spaceAfter": true
+            },
+            {
+              "at": 145,
+              "duration": 0.5,
+              "text": "s-chwá",
+              "spaceAfter": false
+            },
+            {
+              "at": 145.5,
+              "duration": 0.5,
+              "text": "tit",
+              "spaceAfter": true
+            },
+            {
+              "at": 146,
+              "duration": 0.5,
+              "text": "sa",
+              "spaceAfter": true
+            },
+            {
+              "at": 146.5,
+              "duration": 0.5,
+              "text": "ba",
+              "spaceAfter": false
+            },
+            {
+              "at": 147,
+              "duration": 1,
+              "text": "tschók.",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "taeubchen",
+      "label": "Täubchen",
+      "start": 148,
+      "end": 176,
+      "performance_note": "Singt „spit“ zweimal kurz mit scharfem s. Summt dann viermal leise mit.",
+      "lines": [
+        {
+          "text": "Ljúli, ljúli, ljúljuschki,",
+          "cues": [
+            {
+              "at": 148,
+              "duration": 0.5,
+              "text": "Ljú",
+              "spaceAfter": false
+            },
+            {
+              "at": 148.5,
+              "duration": 0.5,
+              "text": "li,",
+              "spaceAfter": true
+            },
+            {
+              "at": 149,
+              "duration": 0.5,
+              "text": "ljú",
+              "spaceAfter": false
+            },
+            {
+              "at": 149.5,
+              "duration": 0.5,
+              "text": "li,",
+              "spaceAfter": true
+            },
+            {
+              "at": 150,
+              "duration": 0.5,
+              "text": "ljúl",
+              "spaceAfter": false
+            },
+            {
+              "at": 150.5,
+              "duration": 0.5,
+              "text": "jusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 151,
+              "duration": 1,
+              "text": "ki,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "sletélissja gúljuschki,",
+          "cues": [
+            {
+              "at": 152,
+              "duration": 0.5,
+              "text": "sle",
+              "spaceAfter": false
+            },
+            {
+              "at": 152.5,
+              "duration": 0.5,
+              "text": "té",
+              "spaceAfter": false
+            },
+            {
+              "at": 153,
+              "duration": 0.5,
+              "text": "lis",
+              "spaceAfter": false
+            },
+            {
+              "at": 153.5,
+              "duration": 0.5,
+              "text": "sja",
+              "spaceAfter": true
+            },
+            {
+              "at": 154,
+              "duration": 0.5,
+              "text": "gú",
+              "spaceAfter": false
+            },
+            {
+              "at": 154.5,
+              "duration": 0.5,
+              "text": "ljusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 155,
+              "duration": 1,
+              "text": "ki,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "sjéli na warótuschki.",
+          "cues": [
+            {
+              "at": 156,
+              "duration": 0.5,
+              "text": "sjé",
+              "spaceAfter": false
+            },
+            {
+              "at": 156.5,
+              "duration": 0.5,
+              "text": "li",
+              "spaceAfter": true
+            },
+            {
+              "at": 157,
+              "duration": 0.5,
+              "text": "na",
+              "spaceAfter": true
+            },
+            {
+              "at": 157.5,
+              "duration": 0.5,
+              "text": "wa",
+              "spaceAfter": false
+            },
+            {
+              "at": 158,
+              "duration": 0.5,
+              "text": "ró",
+              "spaceAfter": false
+            },
+            {
+              "at": 158.5,
+              "duration": 0.5,
+              "text": "tusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 159,
+              "duration": 1,
+              "text": "ki.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "A warótuschki skrip, skrip,",
+          "cues": [
+            {
+              "at": 160,
+              "duration": 0.25,
+              "text": "A",
+              "spaceAfter": true
+            },
+            {
+              "at": 160.25,
+              "duration": 0.25,
+              "text": "wa",
+              "spaceAfter": false
+            },
+            {
+              "at": 160.5,
+              "duration": 0.5,
+              "text": "ró",
+              "spaceAfter": false
+            },
+            {
+              "at": 161,
+              "duration": 0.5,
+              "text": "tusch",
+              "spaceAfter": false
+            },
+            {
+              "at": 161.5,
+              "duration": 0.5,
+              "text": "ki",
+              "spaceAfter": true
+            },
+            {
+              "at": 162,
+              "duration": 1,
+              "text": "skrip,",
+              "spaceAfter": true
+            },
+            {
+              "at": 163,
+              "duration": 1,
+              "text": "skrip,",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "a moj máltschik spit, spit.",
+          "cues": [
+            {
+              "at": 164,
+              "duration": 0.5,
+              "text": "a",
+              "spaceAfter": true
+            },
+            {
+              "at": 164.5,
+              "duration": 0.5,
+              "text": "moj",
+              "spaceAfter": true
+            },
+            {
+              "at": 165,
+              "duration": 0.5,
+              "text": "mál",
+              "spaceAfter": false
+            },
+            {
+              "at": 165.5,
+              "duration": 0.5,
+              "text": "tschik",
+              "spaceAfter": true
+            },
+            {
+              "at": 166,
+              "duration": 0.5,
+              "text": "spit,",
+              "spaceAfter": true
+            },
+            {
+              "at": 167,
+              "duration": 0.5,
+              "text": "spit.",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Mmm …",
+          "cues": [
+            {
+              "at": 168,
+              "duration": 1.5,
+              "text": "Mmm …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Mmm …",
+          "cues": [
+            {
+              "at": 170,
+              "duration": 1.5,
+              "text": "Mmm …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Mmm …",
+          "cues": [
+            {
+              "at": 172,
+              "duration": 1.5,
+              "text": "Mmm …",
+              "spaceAfter": true
+            }
+          ]
+        },
+        {
+          "text": "Mmm …",
+          "cues": [
+            {
+              "at": 174,
+              "duration": 1.5,
+              "text": "Mmm …",
+              "spaceAfter": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

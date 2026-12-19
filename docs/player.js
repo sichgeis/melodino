@@ -1,3 +1,4 @@
+import {sequenceScore} from './verse-sequence.js';
 import {configureScore} from './song-options.js?v=20261016-singalong';
 import {validatePlayback, scoreTracks} from './score-clock.js?v=20261016-mond-text';
 import {AudioOutput, configurePlaybackSession} from './audio-output.js';
@@ -109,6 +110,7 @@ export class BrowserPlayer {
       }
       if (token !== this.generation) return;
       score = configureScore(score, options.melodyInstrument, source);
+      if (options.sequence) score = sequenceScore(score, options.sequence);
       const instrument = options.melodyInstrument ?? options.instrument;
       const needed = new Set(scoreTracks(score, instrument).map(track => track.instrument));
       for (const instrument of needed) {
