@@ -1,4 +1,4 @@
-import {selectedVerses,lyricPosition,validateLyrics} from './lyric-timing.js?v=20261115-leading-rest';
+import {selectedVerses,lyricPosition,validateLyrics} from './lyric-timing.js?v=20261219-verse';
 function el(tag,text,className){const n=document.createElement(tag);if(text!==undefined)n.textContent=text;if(className)n.className=className;return n;}
 export function validateTextCatalog(catalog,songs){
   if(!catalog||catalog.schema_version!==1||!Array.isArray(catalog.songs))throw Error('Ungültiger Textkatalog.');
@@ -54,5 +54,5 @@ export function createStrophePanel(data,source,onSelection){
     if(snapshot.state==='finished')snapshot={state:'finished',verse:chosen.length,quarter:data.quarters,inGap:false};
     paint();
   }
-  paint();return {panel,choices,update,get count(){return chosen.length;}};
+  paint();return {panel,choices,update,get count(){return chosen.length;},get sections(){return data.verses[0].start===0?chosen:undefined;}};
 }

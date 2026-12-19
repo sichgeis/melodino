@@ -1,5 +1,25 @@
 [
   {
+    "title": "Baju, bajuschki, baju",
+    "source": "Aus MusicXML importiert",
+    "bpm": 54.0,
+    "instrument": "clarinet",
+    "duration_seconds": 195.55555555555554,
+    "score_duration_seconds": 195.55555555555554,
+    "quarters": 176.0,
+    "note_count": 243,
+    "transpose": 0,
+    "measure_quarters": 2.0,
+    "verse_gap_bars": 0,
+    "files": {
+      "midi": "assets/baju-bajuschki-baju/melody.mid",
+      "musicxml": "assets/baju-bajuschki-baju/score.musicxml",
+      "csv": "assets/baju-bajuschki-baju/notes.csv",
+      "playback": "assets/baju-bajuschki-baju/playback.json"
+    },
+    "slug": "baju-bajuschki-baju"
+  },
+  {
     "title": "Der Mond ist aufgegangen",
     "source": "Aus MusicXML importiert",
     "bpm": 88.0,

@@ -3,28 +3,36 @@ export function validateLyrics(data, score) {
       !Array.isArray(data.verses)||!data.verses.length||data.verses.length>20)throw Error('Ungültiger Liedtext.');
   const ids=new Set();
   if(data.credit!==undefined&&(typeof data.credit!=='string'||data.credit.length>500))throw Error('Ungültige Quellenangabe.');
+  const written=data.verses.some(v=>v?.start!==undefined||v?.end!==undefined||v?.interludeAt!==undefined);
+  let boundary=0, index=0;
   for(const verse of data.verses){
     if(!verse||typeof verse.id!=='string'||!/^[a-z]+$/.test(verse.id)||ids.has(verse.id)||typeof verse.label!=='string'||
         !Array.isArray(verse.lines)||!verse.lines.length||verse.lines.length>20)throw Error('Ungültige Textstrophe.');
-    ids.add(verse.id);let end=0,count=0;
+    if(written){
+      if(!score||verse.start!==boundary||!Number.isFinite(verse.end)||verse.end<=boundary||verse.end>data.quarters)
+        throw Error('Ungültiger Strophenabschnitt.');
+      boundary=verse.end;
+    }else index=0;
+    ids.add(verse.id);let end=written?verse.start:0,count=0;
     if(verse.performance_note!==undefined&&(typeof verse.performance_note!=='string'||verse.performance_note.length>500))throw Error('Ungültiger Strophenhinweis.');
     for(const line of verse.lines){
       if(typeof line.text!=='string'||!line.text.length||line.text.length>500||!Array.isArray(line.cues)||!line.cues.length)throw Error('Ungültige Textzeile.');
       let text='';
       for(const cue of line.cues){
         if(!cue||!Number.isFinite(cue.at)||cue.at<end-1e-7||(count===0&&!score&&cue.at!==0)||!Number.isFinite(cue.duration)||cue.duration<=0||
-            cue.at+cue.duration>data.quarters+1e-7||typeof cue.text!=='string'||!cue.text.length||cue.text.length>80||typeof cue.spaceAfter!=='boolean'||
+            cue.at+cue.duration>(written?verse.end:data.quarters)+1e-7||typeof cue.text!=='string'||!cue.text.length||cue.text.length>80||typeof cue.spaceAfter!=='boolean'||
             (cue.kind!==undefined&&cue.kind!=='spoken'))throw Error('Ungültige Silbenposition.');
         text+=cue.text+(cue.spaceAfter?' ':'');end=cue.at+cue.duration;count++;
       }
       if(text.trimEnd()!==line.text)throw Error('Text und Silben stimmen nicht überein.');
     }
+    if(verse.interludeAt!==undefined&&(!Number.isFinite(verse.interludeAt)||verse.interludeAt<end||verse.interludeAt>=verse.end))
+      throw Error('Ungültiger Beginn des Zwischenspiels.');
     if((!score&&Math.abs(end-data.quarters)>1e-7)||count>1000)throw Error('Unvollständige Textzuordnung.');
     if(score){
       const cues=verse.lines.flatMap(l=>l.cues);
       const mismatch=()=>{throw Error('Text und Melodierhythmus passen nicht zusammen.');};
       if(score.schema_version!==1||score.quarters!==data.quarters)mismatch();
-      let index=0;
       for(const cue of cues){
         let at=cue.at;
         const end=cue.at+cue.duration;
@@ -39,9 +47,10 @@ export function validateLyrics(data, score) {
           at=note.at+note.duration;
         } while(at<end);
       }
-      if(index!==score.notes.length)mismatch();
+      if(!written&&index!==score.notes.length)mismatch();
     }
   }
+  if(written&&(boundary!==data.quarters||index!==score.notes.length))throw Error('Unvollständige Strophenfolge.');
   return data;
 }
 export function selectedVerses(data, ids) {

@@ -30,12 +30,14 @@ for(const song of read('docs/library.json')){
         const key=id==='researched'?'sleep-standard':experiment;
         data=read(`docs/experiments/data/${key}-${variant}.json`);
       }else data=arrange(source,{...settings,defaultInstrument:song.instrument==='bell'?'glockenspiel':'clarinet'},variant);
+      settings?.shape?.(data,variant);
       data.title=song.title;
       // Distinguish percussion so its switch works independently of harmonic backing.
       data.tracks=data.tracks.map(t=>({...t,role:t.instrument==='woodblock'?'rhythm':t.role}));
       const path=`${song.slug}-${id}-${variant}.json`;
       write(`${output}/${path}`,data);
-      version.variants.push({id:variant,label:labels[variant],description:descriptions[variant],url:`arrangements/${path}`});
+      const description=settings?.descriptions?.[variant]??descriptions[variant];
+      version.variants.push({id:variant,label:labels[variant],description,url:`arrangements/${path}`});
     }
     entry.versions.push(version);
   }

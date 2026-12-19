@@ -1,0 +1,19 @@
+{
+  "title": "Baju, bajuschki, baju",
+  "source": "Aus MusicXML importiert",
+  "bpm": 54.0,
+  "instrument": "clarinet",
+  "duration_seconds": 195.55555555555554,
+  "score_duration_seconds": 195.55555555555554,
+  "quarters": 176.0,
+  "note_count": 243,
+  "transpose": 0,
+  "measure_quarters": 2.0,
+  "verse_gap_bars": 0,
+  "files": {
+    "midi": "melody.mid",
+    "musicxml": "score.musicxml",
+    "csv": "notes.csv",
+    "playback": "playback.json"
+  }
+}

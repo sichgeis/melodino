@@ -454,3 +454,16 @@ def test_moorhexe_photo_system_break_slurs_ties_and_exports():
     assert len(actual_midi) == 71
     for actual,wanted in zip(actual_midi,original):
         assert actual == pytest.approx((wanted[0],wanted[2],wanted[1]),abs=.002)
+
+
+def test_baju_preserves_f_minor_and_written_form(tmp_path):
+    source = EXAMPLE.with_name('baju-bajuschki-baju.musicxml')
+    info = render(source, tmp_path, voice='clarinet', audio=False)
+    score = converter.parse(str(tmp_path / 'score.musicxml'))
+    bars = list(score.parts[0].getElementsByClass(stream.Measure))
+    assert info['quarters'] == 176
+    assert [m.duration.quarterLength for m in bars] == [4] * 42 + [2] * 4
+    assert bars[0].keySignature.sharps == -4
+    assert [n.nameWithOctave for n in bars[2].notes] == ['A-4', 'F4', 'E4', 'C4', 'F4', 'F4', 'F4']
+    assert bars[2].notes[2].pitch.accidental.name == 'natural'
+    assert events(score) == events(load_song(source).score)

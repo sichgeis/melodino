@@ -1,4 +1,23 @@
+import {shapeBaju} from './baju-arrangement.mjs';
+
+const baju={
+  measure:4,pickup:20,
+  shape:shapeBaju,
+  descriptions:{gentle:'Klarinette mit leisem Klaviervorspiel, zwei Zwischenspielen und einem ausklingenden Summmotiv.'},
+  plan:[],
+};
+for(let bar=6;bar<=42;bar++){
+  const q=(bar-1)*4;
+  const response=[6,8,14,16,22,24,30,32].includes(bar);
+  const cadence=bar===42||bar%2===1;
+  const chords=response?['Fm','Bbm6','Fm','C7']:
+    cadence?['Fm','C7','Fm7',null]:['Fm7',null,'Fm','Bbm6'];
+  chords.forEach((name,i)=>{if(name)baju.plan.push([q+i,name]);});
+}
+for(let q=168;q<176;q+=2)baju.plan.push([q,'Fm'],[q+1,'C7']);
+
 export const curated={
+  'baju-bajuschki-baju':baju,
   // Wechsel zwischen 3/4 und 2/4. Je 21 Viertel pro Abschnitt, Taktanfänge im Plan.
   'singt-ein-vogel':{measure:21,pickup:1,plan:[
     [1,'D'],[4,'D'],[7,'A'],[9,'D'],[12,'G'],[15,'D'],[18,'A'],[20,'D'],

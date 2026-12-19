@@ -2,6 +2,11 @@
   "schema_version": 1,
   "songs": [
     {
+      "slug": "baju-bajuschki-baju",
+      "url": "lyrics/baju-bajuschki-baju.json",
+      "preferredVersion": "original"
+    },
+    {
       "slug": "die-alte-moorhexe",
       "url": "lyrics/die-alte-moorhexe.json",
       "preferredVersion": "original"

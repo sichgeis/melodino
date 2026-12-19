@@ -2,6 +2,41 @@
   "schema_version": 1,
   "songs": [
     {
+      "slug": "baju-bajuschki-baju",
+      "versions": [
+        {
+          "id": "original",
+          "label": "Übertragene Melodie",
+          "variants": [
+            {
+              "id": "reference",
+              "label": "Solo · ohne Begleitung",
+              "description": "Nur die Melodie, mit eurem Wunschinstrument.",
+              "url": "arrangements/baju-bajuschki-baju-original-reference.json"
+            },
+            {
+              "id": "warm",
+              "label": "Pur und warm",
+              "description": "Sanfte Phrasendynamik und dezenter Raumklang.",
+              "url": "arrangements/baju-bajuschki-baju-original-warm.json"
+            },
+            {
+              "id": "gentle",
+              "label": "Sanft begleitet",
+              "description": "Klarinette mit leisem Klaviervorspiel, zwei Zwischenspielen und einem ausklingenden Summmotiv.",
+              "url": "arrangements/baju-bajuschki-baju-original-gentle.json"
+            },
+            {
+              "id": "lively",
+              "label": "Lebhaft begleitet",
+              "description": "Flöte mit Nylongitarre, Bass und einem leisen Holzpuls.",
+              "url": "arrangements/baju-bajuschki-baju-original-lively.json"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "slug": "der-mond-ist-aufgegangen",
       "versions": [
         {
